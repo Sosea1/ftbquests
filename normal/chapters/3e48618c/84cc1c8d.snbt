@@ -1,0 +1,19 @@
+{
+	x: 4.5d,
+	y: 0.5d,
+	dependencies: [
+		"c31686c1"
+	],
+	tasks: [{
+		uid: "4d296f9d",
+		type: "item",
+		items: [{
+			item: "ic2:plate 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "cb65a383",
+		type: "xp",
+		xp: 10
+	}]
+}

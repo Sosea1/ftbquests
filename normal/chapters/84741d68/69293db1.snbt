@@ -1,0 +1,14 @@
+{
+	x: -1.0d,
+	y: -2.0d,
+	dependencies: [
+		"7d2fba26"
+	],
+	tasks: [{
+		uid: "dd9626cc",
+		type: "item",
+		items: [{
+			item: "avaritia:resource 1 2"
+		}]
+	}]
+}

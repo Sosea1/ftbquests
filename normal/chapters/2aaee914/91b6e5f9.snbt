@@ -1,0 +1,51 @@
+{
+	title: "Броня для пряток",
+	x: 2.5d,
+	y: 2.5d,
+	text: [
+		"С виду невзрачная броня становится по настоящему имбой если нажать Shift"
+	],
+	dependencies: [
+		"6d298370"
+	],
+	tasks: [{
+		uid: "4e860fde",
+		type: "item",
+		items: [{
+			id: "mekanism:cardboard_helmet",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "b56d252f",
+		type: "item",
+		items: [{
+			id: "mekanism:cardboard_leggings",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "c5b5e7e4",
+		type: "item",
+		items: [{
+			id: "mekanism:cardboard_chestplate",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "d5366dbd",
+		type: "item",
+		items: [{
+			id: "mekanism:cardboard_boots",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

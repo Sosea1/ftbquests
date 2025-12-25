@@ -1,0 +1,12 @@
+{
+	title: "&bНачинаем производить пластик!",
+	x: 15.5d,
+	y: -8.5d,
+	tasks: [{
+		uid: "bda8173f",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:petrol_quarry"
+		}]
+	}]
+}

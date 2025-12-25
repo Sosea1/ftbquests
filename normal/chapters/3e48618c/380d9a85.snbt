@@ -1,0 +1,17 @@
+{
+	x: 16.0d,
+	y: -7.0d,
+	text: [
+		"Хранит в себе SE"
+	],
+	dependencies: [
+		"fa9b7468"
+	],
+	tasks: [{
+		uid: "fb8626fb",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine3 1 57"
+		}]
+	}]
+}

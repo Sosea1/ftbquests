@@ -1,0 +1,18 @@
+{
+	x: -7.5d,
+	y: -8.0d,
+	shape: "pentagon",
+	tasks: [{
+		uid: "470a891e",
+		type: "item",
+		items: [{
+			id: "gravisuite:gravichestplate",
+			Damage: 26s,
+			tag: {
+				charge: 0.0d
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,20 @@
+{
+	x: 5.5d,
+	y: -5.5d,
+	text: [
+		"Так стоп. Почему так сложно?"
+	],
+	dependencies: [
+		"37f5a3df",
+		"0d1dcb2f"
+	],
+	tasks: [{
+		uid: "f0da9b31",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:wiring_storage",
+			Damage: 3s,
+			tag: {}
+		}]
+	}]
+}

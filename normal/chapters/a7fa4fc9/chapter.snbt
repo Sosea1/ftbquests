@@ -1,0 +1,7 @@
+{
+	title: "Магия",
+	icon: "thaumcraft:salis_mundus",
+	always_invisible: 0b,
+	group: 0,
+	default_quest_shape: ""
+}

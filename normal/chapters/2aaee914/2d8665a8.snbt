@@ -1,0 +1,11 @@
+{
+	x: -3.0d,
+	y: 0.5d,
+	tasks: [{
+		uid: "980b116c",
+		type: "item",
+		items: [{
+			item: "mekanism:speedupgrade"
+		}]
+	}]
+}

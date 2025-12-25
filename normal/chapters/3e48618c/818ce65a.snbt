@@ -1,0 +1,18 @@
+{
+	x: 16.5d,
+	y: -5.5d,
+	shape: "circle",
+	text: [
+		"Полный комплект производства Соларитовых штук!"
+	],
+	dependencies: [
+		"34b36ede"
+	],
+	tasks: [{
+		uid: "20900668",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:gen_sunnarium"
+		}]
+	}]
+}

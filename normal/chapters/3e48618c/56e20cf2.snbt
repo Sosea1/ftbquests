@@ -1,0 +1,19 @@
+{
+	x: 13.5d,
+	y: 11.0d,
+	dependencies: [
+		"1b76d09b"
+	],
+	tasks: [{
+		uid: "0a0b4e8d",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:water_neutron",
+			tag: {
+				advDmg: 0
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

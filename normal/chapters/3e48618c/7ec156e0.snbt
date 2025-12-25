@@ -1,0 +1,12 @@
+{
+	x: 24.5d,
+	y: -8.0d,
+	shape: "square",
+	tasks: [{
+		uid: "bce604d8",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:upgrade_speed_creation"
+		}]
+	}]
+}

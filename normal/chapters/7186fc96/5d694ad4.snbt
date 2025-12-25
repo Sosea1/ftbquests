@@ -1,0 +1,18 @@
+{
+	title: "Индустриальные сумки",
+	x: -17.5d,
+	y: -11.5d,
+	shape: "octagon",
+	tasks: [{
+		uid: "ccf85a1e",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:iu_bags",
+			tag: {
+				charge: 50000.0d
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

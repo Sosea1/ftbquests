@@ -1,0 +1,15 @@
+{
+	title: "Энергия",
+	x: -7.5d,
+	y: 0.0d,
+	dependencies: [
+		"d353c2ee"
+	],
+	tasks: [{
+		uid: "c195ab90",
+		type: "item",
+		items: [{
+			item: "minecraft:redstone"
+		}]
+	}]
+}

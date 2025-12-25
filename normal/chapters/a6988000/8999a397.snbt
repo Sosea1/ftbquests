@@ -1,0 +1,24 @@
+{
+	title: "{ftbuniversity.redstonerelay.title}",
+	x: -3.9656462585033907d,
+	y: -1.487414965986389d,
+	description: "{ftbuniversity.redstonerelay.subtitle}",
+	text: [
+		"{ftbuniversity.redstonerelay.desc1}",
+		"",
+		"{ftbuniversity.redstonerelay.desc2}"
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"c31b9cbc"
+	],
+	hide: 1b,
+	size: 0.5d,
+	tasks: [{
+		uid: "bcab96bc",
+		type: "item",
+		items: [{
+			item: "thaumcraft:redstone_relay"
+		}]
+	}]
+}

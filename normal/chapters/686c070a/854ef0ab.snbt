@@ -1,0 +1,36 @@
+{
+	title: "Аддон для драконика 0_0",
+	x: 4.5d,
+	y: 4.5d,
+	text: [
+		"Это быстро, это сильно, это мощно, просто нет слов, это прекрасно"
+	],
+	dependencies: [
+		"1fa12bb7"
+	],
+	tasks: [{
+		uid: "95812fbc",
+		type: "item",
+		items: [{
+			id: "draconicadditions:chaotic_staff_of_power",
+			ForgeCaps: {
+				Parent: {
+					Items: [],
+					Size: 36
+				}
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "07440404",
+		type: "xp",
+		xp: 60
+	},
+	{
+		uid: "14e4fe81",
+		type: "item",
+		item: "deliciousdelights:heart_cookie_5"
+	}]
+}

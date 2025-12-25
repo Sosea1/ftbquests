@@ -1,0 +1,17 @@
+{
+	x: 6.0d,
+	y: 11.0d,
+	text: [
+		"{q.botania.hovering_hourglass.desc}"
+	],
+	dependencies: [
+		"c8d050c2"
+	],
+	tasks: [{
+		uid: "38c1566e",
+		type: "item",
+		items: [{
+			item: "botania:hourglass"
+		}]
+	}]
+}

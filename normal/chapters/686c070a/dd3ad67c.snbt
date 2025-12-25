@@ -1,0 +1,33 @@
+{
+	title: "Максимальный уровень!",
+	x: 2.5d,
+	y: -3.5d,
+	text: [
+		"Настало время прокачать все на максимальный уровень!",
+		"Получив максимальное улучшение, куда же ты отправишься дальше?"
+	],
+	dependencies: [
+		"1fa12bb7"
+	],
+	tasks: [{
+		uid: "c2b741bc",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:upgrade 1 35"
+		}]
+	}],
+	rewards: [{
+		uid: "4ab06851",
+		type: "xp",
+		xp: 60
+	},
+	{
+		uid: "a2a9e299",
+		type: "item",
+		item: {
+			id: "thermalexpansion:reservoir",
+			Damage: 2s,
+			tag: {}
+		}
+	}]
+}

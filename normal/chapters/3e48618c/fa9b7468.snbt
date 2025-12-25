@@ -1,0 +1,17 @@
+{
+	x: 14.5d,
+	y: -7.0d,
+	text: [
+		"Проводит SE энергию"
+	],
+	dependencies: [
+		"3be1b4e8"
+	],
+	tasks: [{
+		uid: "152ec4dc",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:se_iu_item"
+		}]
+	}]
+}

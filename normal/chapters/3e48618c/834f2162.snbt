@@ -1,0 +1,17 @@
+{
+	x: 8.0d,
+	y: -15.5d,
+	text: [
+		"Вмещает в себя 36 генераторов жидкой материи"
+	],
+	dependencies: [
+		"cc938e50"
+	],
+	tasks: [{
+		uid: "4077d909",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine2"
+		}]
+	}]
+}

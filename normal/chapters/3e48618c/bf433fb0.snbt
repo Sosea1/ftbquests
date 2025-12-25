@@ -1,0 +1,16 @@
+{
+	title: "&eПерерабатываем нефть",
+	x: 17.5d,
+	y: -8.5d,
+	dependencies: [
+		"d3277235"
+	],
+	tasks: [{
+		uid: "855a236b",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:refiner",
+			tag: {}
+		}]
+	}]
+}

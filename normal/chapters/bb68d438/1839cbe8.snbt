@@ -1,0 +1,16 @@
+{
+	x: 9.0d,
+	y: 4.5d,
+	tasks: [{
+		uid: "48a07d38",
+		type: "item",
+		items: [{
+			id: "wct:wct",
+			tag: {
+				InfinityEnergy: 0
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

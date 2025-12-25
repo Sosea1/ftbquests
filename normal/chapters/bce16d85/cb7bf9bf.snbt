@@ -1,0 +1,37 @@
+{
+	title: "Скоро будет сон!",
+	x: 2.0d,
+	y: -4.0d,
+	shape: "octagon",
+	text: [
+		"Шерсть и нити самое важное для здорового сна. В этот раз советую почаще убивать паучков или выращивать лен, думаю их пригодится много :)"
+	],
+	dependencies: [
+		"033afa43"
+	],
+	tasks: [{
+		uid: "d45a014e",
+		type: "item",
+		items: [{
+			id: "itemfilters:filter",
+			tag: {
+				display: {
+					Name: "Any wool"
+				}
+			},
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "wool"
+				}
+			}
+		}]
+	},
+	{
+		uid: "53b78701",
+		type: "item",
+		items: [{
+			item: "minecraft:string"
+		}]
+	}]
+}

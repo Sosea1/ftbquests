@@ -1,0 +1,13 @@
+{
+	title: "Это база",
+	icon: "rftools:machine_base",
+	x: -5.5d,
+	y: -0.5d,
+	tasks: [{
+		uid: "2dd7b802",
+		type: "item",
+		items: [{
+			item: "rftools:machine_base"
+		}]
+	}]
+}

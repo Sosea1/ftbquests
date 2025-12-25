@@ -1,0 +1,17 @@
+{
+	x: -4.0d,
+	y: -1.5d,
+	text: [
+		"Добавляется 1 дополнительный слот, чуть меньше потребляет энергию"
+	],
+	dependencies: [
+		"11691127"
+	],
+	tasks: [{
+		uid: "0762b1c7",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:moremachine"
+		}]
+	}]
+}

@@ -1,0 +1,15 @@
+{
+	x: 0.0d,
+	y: -4.5d,
+	dependencies: [
+		"171618f3"
+	],
+	tasks: [{
+		uid: "86084579",
+		type: "item",
+		items: [{
+			item: "mekanismecoenergistics:ecogenerator 1 4"
+		}],
+		ignore_nbt: 1b
+	}]
+}

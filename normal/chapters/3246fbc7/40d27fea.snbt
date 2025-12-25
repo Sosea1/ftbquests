@@ -1,0 +1,14 @@
+{
+	x: 13.5d,
+	y: -1.5d,
+	dependencies: [
+		"86b7efbc"
+	],
+	tasks: [{
+		uid: "5c7b05f0",
+		type: "item",
+		items: [{
+			item: "bhc:green_heart"
+		}]
+	}]
+}

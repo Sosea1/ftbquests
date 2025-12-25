@@ -1,0 +1,31 @@
+{
+	x: 6.1d,
+	y: 6.4d,
+	text: [
+		"Насколько безопасно жарить стейки в такой печи никто не знает, но вот то что это куда эффективнее чем в обычной - это точно"
+	],
+	dependencies: [
+		"a7410660"
+	],
+	tasks: [{
+		uid: "2602792c",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:nuclear_furnace"
+		}]
+	}],
+	rewards: [{
+		uid: "7f149657",
+		type: "custom",
+		title: "{e2ee.quest.uncommon}",
+		icon: {
+			id: "ftbquests:lootcrate",
+			tag: {
+				type: "uncommon"
+			}
+		},
+		tags: [
+			"loot"
+		]
+	}]
+}

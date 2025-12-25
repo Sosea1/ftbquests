@@ -1,0 +1,15 @@
+{
+	title: "Industrial Foregoing",
+	icon: "industrialforegoing:book_manual",
+	x: -4.0d,
+	y: 1.0d,
+	text: [
+		"Мод про бесконечный бур, бесконечность и розовых слаймов"
+	],
+	rewards: [{
+		uid: "40b9f989",
+		type: "item",
+		item: "industrialforegoing:conveyor",
+		count: 32
+	}]
+}

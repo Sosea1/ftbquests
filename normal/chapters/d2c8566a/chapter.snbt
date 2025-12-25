@@ -1,0 +1,64 @@
+{
+	title: "Природа",
+	icon: {
+		id: "forestry:sapling",
+		tag: {
+			IsAnalyzed: 0b,
+			Genome: {
+				Chromosomes: [{
+					Slot: 0b,
+					UID0: "forestry.treeIpe",
+					UID1: "forestry.treeIpe"
+				},
+				{
+					Slot: 1b,
+					UID0: "forestry.heightLarge",
+					UID1: "forestry.heightLarge"
+				},
+				{
+					Slot: 2b,
+					UID0: "forestry.saplingsLower",
+					UID1: "forestry.saplingsLower"
+				},
+				{
+					Slot: 3b,
+					UID0: "forestry.fruitNone",
+					UID1: "forestry.fruitNone"
+				},
+				{
+					Slot: 4b,
+					UID0: "forestry.yieldLowest",
+					UID1: "forestry.yieldLowest"
+				},
+				{
+					Slot: 5b,
+					UID0: "forestry.sappinessLower",
+					UID1: "forestry.sappinessLower"
+				},
+				{
+					Slot: 6b,
+					UID0: "forestry.leavesNone",
+					UID1: "forestry.leavesNone"
+				},
+				{
+					Slot: 7b,
+					UID0: "forestry.maturationAverage",
+					UID1: "forestry.maturationAverage"
+				},
+				{
+					Slot: 8b,
+					UID0: "forestry.i2d",
+					UID1: "forestry.i2d"
+				},
+				{
+					Slot: 9b,
+					UID0: "forestry.fireproofFalse",
+					UID1: "forestry.fireproofFalse"
+				}]
+			}
+		}
+	},
+	always_invisible: 0b,
+	group: 0,
+	default_quest_shape: ""
+}

@@ -1,0 +1,18 @@
+{
+	x: -7.0d,
+	y: 1.5d,
+	shape: "rsquare",
+	text: [
+		"Всего 4 слотов, меньшее потребление энергии"
+	],
+	dependencies: [
+		"a036da34"
+	],
+	tasks: [{
+		uid: "e7dcf96b",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:moremachine1 1 2"
+		}]
+	}]
+}

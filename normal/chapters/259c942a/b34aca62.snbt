@@ -1,0 +1,19 @@
+{
+	x: 1.5d,
+	y: 4.8d,
+	dependencies: [
+		"959882ea"
+	],
+	tasks: [{
+		uid: "b107f462",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration0 1 6"
+		}]
+	}],
+	rewards: [{
+		uid: "001d8f9c",
+		type: "random",
+		table: 94
+	}]
+}

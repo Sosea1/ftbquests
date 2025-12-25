@@ -1,0 +1,22 @@
+{
+	x: -1.8333333333333335d,
+	y: 4.833333333333333d,
+	text: [
+		"Получать энергию из воздуха, мечта многих, но некоторые ее воплащают в жизнь "
+	],
+	dependencies: [
+		"84558dfe"
+	],
+	tasks: [{
+		uid: "04e11bea",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:wooden_device1 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "5615bec7",
+		type: "random",
+		table: 72
+	}]
+}

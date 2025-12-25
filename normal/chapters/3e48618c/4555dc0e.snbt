@@ -1,0 +1,23 @@
+{
+	x: 3.5d,
+	y: -0.5d,
+	text: [
+		"&3Отлично! &fТеперь ты можешь изолировать провода"
+	],
+	dependencies: [
+		"f8237bd1"
+	],
+	tasks: [{
+		uid: "de3fa1a9",
+		type: "item",
+		items: [{
+			item: "ic2:crafting"
+		}],
+		count: 8L
+	}],
+	rewards: [{
+		uid: "6ebf89c3",
+		type: "xp",
+		xp: 10
+	}]
+}

@@ -1,0 +1,22 @@
+{
+	title: "{ftbuniversity.brainjar.title}",
+	x: -3.08537414965987d,
+	y: 0.344816326530605d,
+	description: "{ftbuniversity.brainjar.subtitle}",
+	text: [
+		"{ftbuniversity.brainjar.desc}"
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"f8439115"
+	],
+	hide: 1b,
+	size: 0.5d,
+	tasks: [{
+		uid: "96ab9149",
+		type: "item",
+		items: [{
+			item: "thaumcraft:jar_brain"
+		}]
+	}]
+}

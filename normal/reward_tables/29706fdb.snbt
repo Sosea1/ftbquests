@@ -1,0 +1,29 @@
+{
+	title: "{ftbuniversity.proteindna.rewards}",
+	loot_size: 1,
+	rewards: [{
+		item: {
+			id: "forestry:refractory",
+			Damage: 1s,
+			tag: {
+				Fluid: {
+					FluidName: "liquiddna",
+					Amount: 1000
+				}
+			}
+		}
+	},
+	{
+		item: {
+			id: "forestry:refractory",
+			Damage: 1s,
+			tag: {
+				Fluid: {
+					FluidName: "protein",
+					Amount: 1000
+				}
+			}
+		},
+		count: 5
+	}]
+}

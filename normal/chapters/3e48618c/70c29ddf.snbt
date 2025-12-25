@@ -1,0 +1,12 @@
+{
+	x: 28.5d,
+	y: -8.0d,
+	shape: "square",
+	tasks: [{
+		uid: "856db6b6",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:module_quickly"
+		}]
+	}]
+}

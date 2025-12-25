@@ -1,0 +1,19 @@
+{
+	x: 12.5d,
+	y: 10.0d,
+	dependencies: [
+		"28a67c50"
+	],
+	tasks: [{
+		uid: "b00ccb73",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:water_myphical",
+			tag: {
+				advDmg: 0
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

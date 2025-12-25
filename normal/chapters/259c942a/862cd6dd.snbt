@@ -1,0 +1,23 @@
+{
+	title: "Все для механизмов",
+	x: 1.5d,
+	y: 0.8333333333333333d,
+	text: [
+		"Сложные механизмы требуют инженерный блок для работы, это важная часть без которой они бы не заработали"
+	],
+	dependencies: [
+		"31226025"
+	],
+	tasks: [{
+		uid: "391ca239",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration0 1 3"
+		}]
+	}],
+	rewards: [{
+		uid: "4420af0b",
+		type: "random",
+		table: 94
+	}]
+}

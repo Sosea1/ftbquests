@@ -1,0 +1,11 @@
+{
+	x: -3.0d,
+	y: 4.5d,
+	tasks: [{
+		uid: "ca76dd16",
+		type: "item",
+		items: [{
+			item: "mekanism:gasupgrade"
+		}]
+	}]
+}

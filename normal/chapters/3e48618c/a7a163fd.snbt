@@ -1,0 +1,19 @@
+{
+	x: 3.0d,
+	y: -2.0d,
+	dependencies: [
+		"4555dc0e"
+	],
+	tasks: [{
+		uid: "23e1cc43",
+		type: "item",
+		items: [{
+			id: "ic2:cable",
+			tag: {
+				type: 0b,
+				insulation: 1b
+			}
+		}],
+		count: 8L
+	}]
+}

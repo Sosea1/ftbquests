@@ -1,0 +1,16 @@
+{
+	x: 22.0d,
+	y: 2.5d,
+	shape: "diamond",
+	text: [
+		"Универсальный провод",
+		"Проводит энергию, тепло, SE, QE, охлождение и опыт."
+	],
+	tasks: [{
+		uid: "dda132fc",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:universal_cable_item"
+		}]
+	}]
+}

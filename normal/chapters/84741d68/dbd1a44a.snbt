@@ -1,0 +1,15 @@
+{
+	title: "Уже целый самородок!",
+	x: -1.0d,
+	y: -1.0d,
+	dependencies: [
+		"69293db1"
+	],
+	tasks: [{
+		uid: "60c0a369",
+		type: "item",
+		items: [{
+			item: "avaritia:resource 1 3"
+		}]
+	}]
+}

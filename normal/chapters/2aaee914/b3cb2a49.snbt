@@ -1,0 +1,18 @@
+{
+	x: 9.333333333333332d,
+	y: 3.466666666666667d,
+	text: [
+		"{q.mekanism.energized_smelter.desc}"
+	],
+	dependencies: [
+		"6d298370"
+	],
+	tasks: [{
+		uid: "79ecbee5",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock 1 10"
+		}],
+		ignore_nbt: 1b
+	}]
+}

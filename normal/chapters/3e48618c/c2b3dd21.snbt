@@ -1,0 +1,15 @@
+{
+	x: 4.0d,
+	y: -12.5d,
+	shape: "circle",
+	dependencies: [
+		"a8f1ce12"
+	],
+	tasks: [{
+		uid: "86565c53",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:transformer_iu 1 5"
+		}]
+	}]
+}

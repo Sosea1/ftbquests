@@ -1,0 +1,29 @@
+{
+	title: "Это топ сет?",
+	x: 13.0d,
+	y: -2.0d,
+	text: [
+		"Один из лучших видов брони в сборке, лучше только из драконика"
+	],
+	dependencies: [
+		"1fa12bb7"
+	],
+	tasks: [{
+		uid: "93fd7c40",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:itemarmorquantumchestplate",
+			Damage: 27s,
+			tag: {
+				ID_Item: 2147483647
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "8e047e63",
+		type: "xp",
+		xp: 60
+	}]
+}

@@ -1,0 +1,76 @@
+{
+	x: 1.5d,
+	y: -1.0d,
+	description: "{ftbuniversity.cutmach.subtitle}",
+	text: [
+		"{ftbuniversity.cutmach.desc}"
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"3e37b324"
+	],
+	tasks: [{
+		uid: "a7de3a6d",
+		type: "item",
+		items: [{
+			item: "advancedrocketry:cuttingmachine"
+		}]
+	},
+	{
+		uid: "d136ec48",
+		type: "item",
+		title: "{ftbuniversity.motors}",
+		disable_toast: 1b,
+		items: [{
+			id: "itemfilters:filter",
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "blockMotor"
+				}
+			}
+		}]
+	},
+	{
+		uid: "0a7a2e30",
+		type: "item",
+		disable_toast: 1b,
+		items: [{
+			item: "advancedrocketry:sawblade"
+		}]
+	},
+	{
+		uid: "8e5b8178",
+		type: "item",
+		title: "{ftbuniversity.plugs}",
+		disable_toast: 1b,
+		items: [{
+			item: "libvulpes:forgepowerinput"
+		},
+		{
+			item: "libvulpes:ic2plug"
+		}]
+	},
+	{
+		uid: "6cfcb1eb",
+		type: "item",
+		disable_toast: 1b,
+		items: [{
+			item: "libvulpes:hatch"
+		}]
+	},
+	{
+		uid: "911de499",
+		type: "item",
+		disable_toast: 1b,
+		items: [{
+			item: "libvulpes:hatch 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "06b0f05a",
+		type: "item",
+		item: "advancedrocketry:thermite",
+		count: 64
+	}]
+}

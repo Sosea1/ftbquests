@@ -1,0 +1,14 @@
+{
+	x: 13.5d,
+	y: 2.5d,
+	dependencies: [
+		"8578c21d"
+	],
+	tasks: [{
+		uid: "cbdbf197",
+		type: "item",
+		items: [{
+			item: "bhc:red_heart_canister"
+		}]
+	}]
+}

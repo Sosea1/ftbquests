@@ -1,0 +1,14 @@
+{
+	x: 17.5d,
+	y: -4.0d,
+	text: [
+		"Генерирует нейтрон"
+	],
+	tasks: [{
+		uid: "a84a64c9",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine 1 5"
+		}]
+	}]
+}

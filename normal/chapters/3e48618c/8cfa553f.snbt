@@ -1,0 +1,86 @@
+{
+	x: -3.5d,
+	y: -9.5d,
+	shape: "pentagon",
+	text: [
+		"Зависимость от &bНано технологий!"
+	],
+	tasks: [{
+		uid: "03913a55",
+		type: "item",
+		items: [{
+			id: "ic2:nano_saber",
+			Damage: 26s,
+			tag: {
+				charge: 0.0d
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "dc65b0f7",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:nanopickaxe",
+			Damage: 27s,
+			tag: {
+				ID_Item: 2147483647
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "28b59e14",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:nanoaxe",
+			Damage: 27s,
+			tag: {
+				ID_Item: 2147483647
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "04def7c2",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:nanoshovel",
+			Damage: 27s,
+			tag: {
+				ID_Item: 2147483647
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "5476e030",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:nano_bow",
+			Damage: 27s,
+			tag: {
+				ID_Item: 2147483647
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "5ac01a94",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:nanodrill",
+			Damage: 27s,
+			tag: {
+				ID_Item: 2147483647
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

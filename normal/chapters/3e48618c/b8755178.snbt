@@ -1,0 +1,20 @@
+{
+	x: 22.5d,
+	y: -7.0d,
+	shape: "hexagon",
+	text: [
+		"Улучшеный молекулярный сборщик нужен для того чтобы делать модули для инструментов/брони"
+	],
+	tasks: [{
+		uid: "bb0f6447",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:double_transformer"
+		}]
+	}],
+	rewards: [{
+		uid: "0de322c6",
+		type: "item",
+		item: "industrialupgrade:machines 1 3"
+	}]
+}

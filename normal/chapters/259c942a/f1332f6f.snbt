@@ -1,0 +1,44 @@
+{
+	title: "Пресс-формы",
+	x: -0.16666666666666663d,
+	y: 6.166666666666667d,
+	text: [
+		"Пресс формы позволяют изготавливать нужные детали путем выдавливания материала. Это довольно сложный процесс в котором важна точность "
+	],
+	dependencies: [
+		"6766877f"
+	],
+	tasks: [{
+		uid: "6df6a51d",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:mold"
+		}]
+	},
+	{
+		uid: "f8bdb561",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:mold 1 1"
+		}]
+	},
+	{
+		uid: "c3b83ee2",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:mold 1 2"
+		}]
+	},
+	{
+		uid: "ed3b141e",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:mold 1 4"
+		}]
+	}],
+	rewards: [{
+		uid: "7ba783d8",
+		type: "random",
+		table: 72
+	}]
+}

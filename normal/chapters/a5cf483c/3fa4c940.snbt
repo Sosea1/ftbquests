@@ -1,0 +1,16 @@
+{
+	title: "{greedycraft.quest.3fa4c940.title}",
+	x: 4.0d,
+	y: -4.0d,
+	description: "{greedycraft.quest.3fa4c940.desc}",
+	dependencies: [
+		"64609cf0"
+	],
+	tasks: [{
+		uid: "62c5db5b",
+		type: "item",
+		items: [{
+			item: "astralsorcery:blockinfusedwood"
+		}]
+	}]
+}

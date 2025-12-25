@@ -1,0 +1,15 @@
+{
+	x: 13.5d,
+	y: -13.0d,
+	shape: "diamond",
+	hide_dependency_lines: 1b,
+	dependency_requirement: "one_completed",
+	size: 1.1d,
+	tasks: [{
+		uid: "62bc988f",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:converter_matter"
+		}]
+	}]
+}

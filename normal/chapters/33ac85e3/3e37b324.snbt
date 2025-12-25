@@ -1,0 +1,18 @@
+{
+	title: "Голограммы",
+	x: 0.0d,
+	y: 0.0d,
+	description: "{ftbuniversity.holoprojector.subtitle}",
+	text: [
+		"Голо-проектор - основной друг в постройке многоблочных машин, скажем нет скучным одноблочным машинам, даешь большие механизмы, с капелькой реализма",
+		""
+	],
+	min_width: 275,
+	tasks: [{
+		uid: "743c7ea4",
+		type: "item",
+		items: [{
+			item: "libvulpes:holoprojector"
+		}]
+	}]
+}

@@ -1,0 +1,35 @@
+{
+	title: "&3Ресурсы из энергии?",
+	x: 8.0d,
+	y: -13.5d,
+	shape: "diamond",
+	size: 1.1d,
+	tasks: [{
+		uid: "c9cc19cd",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:simplemachine 1 6"
+		}]
+	},
+	{
+		uid: "2cc836ba",
+		type: "item",
+		items: [{
+			item: "ic2:te 1 64"
+		}]
+	},
+	{
+		uid: "550c000d",
+		type: "item",
+		items: [{
+			item: "ic2:te 1 63"
+		}]
+	},
+	{
+		uid: "4bb62b36",
+		type: "item",
+		items: [{
+			item: "ic2:te 1 62"
+		}]
+	}]
+}

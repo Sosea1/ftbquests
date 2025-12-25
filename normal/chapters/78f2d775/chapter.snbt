@@ -1,0 +1,10 @@
+{
+	title: "Едаааа",
+	icon: "minecraft:apple",
+	description: [
+		"These quests will walk you through the Agricraft seed breeding."
+	],
+	always_invisible: 0b,
+	group: -758622614,
+	default_quest_shape: ""
+}

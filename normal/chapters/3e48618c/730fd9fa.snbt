@@ -1,0 +1,14 @@
+{
+	x: 5.0d,
+	y: 6.5d,
+	dependencies: [
+		"0dcfb4d4"
+	],
+	tasks: [{
+		uid: "c457d4e1",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:crafting_elements 1 92"
+		}]
+	}]
+}

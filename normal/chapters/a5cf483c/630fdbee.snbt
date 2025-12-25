@@ -1,0 +1,28 @@
+{
+	title: "{greedycraft.quest.630fdbee.title}",
+	x: -1.0d,
+	y: -2.0d,
+	description: "{greedycraft.quest.630fdbee.desc}",
+	dependencies: [
+		"4f8c9539"
+	],
+	tasks: [{
+		uid: "1ef4613e",
+		type: "item",
+		items: [{
+			id: "astralsorcery:itemrockcrystalsimple",
+			tag: {
+				astralsorcery: {
+					crystalProperties: {
+						collectiveCapability: 100,
+						size: 400,
+						fract: 0,
+						purity: 100,
+						sizeOverride: -1
+					}
+				}
+			}
+		}],
+		ignore_nbt: 1b
+	}]
+}

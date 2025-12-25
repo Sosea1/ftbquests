@@ -1,0 +1,12 @@
+{
+	title: "&cКарьер!",
+	x: 16.0d,
+	y: -12.0d,
+	tasks: [{
+		uid: "8aa79498",
+		type: "item",
+		items: [{
+			item: "simplyquarries:simplyquarries"
+		}]
+	}]
+}

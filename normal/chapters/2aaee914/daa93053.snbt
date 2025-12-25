@@ -1,0 +1,12 @@
+{
+	x: 9.5d,
+	y: 0.0d,
+	tasks: [{
+		uid: "b73f50a9",
+		type: "item",
+		items: [{
+			item: "mekanismmultiblockmachine:multiblockgenerator 1 1"
+		}],
+		ignore_nbt: 1b
+	}]
+}

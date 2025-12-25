@@ -1,0 +1,11 @@
+{
+	x: 18.5d,
+	y: -14.0d,
+	tasks: [{
+		uid: "1993d65a",
+		type: "item",
+		items: [{
+			item: "powerutils:powerutils 1 2"
+		}]
+	}]
+}

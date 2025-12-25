@@ -1,0 +1,30 @@
+{
+	title: "Опора может пригодиться",
+	icon: "immersiveengineering:metal_decoration2 1 7",
+	x: -2.5d,
+	y: -0.5d,
+	dependencies: [
+		"1c4deb33"
+	],
+	or_tasks: 1b,
+	tasks: [{
+		uid: "cafb5e90",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration2 1 8"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "de58470d",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration2 1 7"
+		}]
+	}],
+	rewards: [{
+		uid: "24ee75b5",
+		type: "random",
+		table: 72
+	}]
+}

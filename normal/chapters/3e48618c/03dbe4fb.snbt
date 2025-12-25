@@ -1,0 +1,15 @@
+{
+	title: "&9Холодильник",
+	x: 0.0d,
+	y: 6.0d,
+	text: [
+		"Почти каждый механизм нужно охлаждать с помощью Холодильника"
+	],
+	tasks: [{
+		uid: "08d825dc",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine3 1 10"
+		}]
+	}]
+}

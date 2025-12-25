@@ -1,0 +1,26 @@
+{
+	title: "&bШаблоны",
+	x: 23.5d,
+	y: -10.5d,
+	shape: "diamond",
+	text: [
+		""
+	],
+	dependencies: [
+		"51a030e8"
+	],
+	tasks: [{
+		uid: "16797c94",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:module_schedule"
+		}]
+	},
+	{
+		uid: "db042fd2",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:rotorupgrade_schemes"
+		}]
+	}]
+}

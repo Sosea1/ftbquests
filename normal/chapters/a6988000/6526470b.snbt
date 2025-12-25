@@ -1,0 +1,27 @@
+{
+	title: "{ftbuniversity.charmundying.title}",
+	x: -3.4412414965986144d,
+	y: -3.830214625850342d,
+	description: "{ftbuniversity.charmundying.subtitle}",
+	text: [
+		"{ftbuniversity.charmundying.desc1}",
+		"",
+		"{ftbuniversity.charmundying.desc2}"
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"fa8540c9"
+	],
+	hide: 1b,
+	size: 0.375d,
+	optional: 1b,
+	tasks: [{
+		uid: "3d4151c1",
+		type: "item",
+		items: [{
+			item: "thaumcraft:charm_undying"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

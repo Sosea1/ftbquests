@@ -1,0 +1,15 @@
+{
+	x: 10.5d,
+	y: -16.5d,
+	shape: "square",
+	dependencies: [
+		"cc938e50"
+	],
+	tasks: [{
+		uid: "cd69007f",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:solid 1 7"
+		}]
+	}]
+}

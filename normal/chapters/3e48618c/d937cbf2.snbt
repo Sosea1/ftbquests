@@ -1,0 +1,13 @@
+{
+	title: "&l&aМодули для инструментов",
+	x: 24.0d,
+	y: -6.5d,
+	shape: "diamond",
+	tasks: [{
+		uid: "8795da02",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:upgrademodules 1 3"
+		}]
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	x: 2.8d,
+	y: -0.5d,
+	text: [
+		"Посмотрим"
+	],
+	dependencies: [
+		"862cd6dd"
+	],
+	tasks: [{
+		uid: "14de90c3",
+		type: "item",
+		items: [{
+			item: "immersivepetroleum:schematic"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "61266e9e",
+		type: "random",
+		table: 94
+	}]
+}

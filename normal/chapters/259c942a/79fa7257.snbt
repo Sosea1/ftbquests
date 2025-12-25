@@ -1,0 +1,20 @@
+{
+	x: 3.0d,
+	y: 0.83d,
+	dependencies: [
+		"862cd6dd"
+	],
+	tasks: [{
+		uid: "54d81314",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:sheetmetal 9 3"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "675207b5",
+		type: "random",
+		table: 94
+	}]
+}

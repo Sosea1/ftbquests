@@ -1,0 +1,31 @@
+{
+	x: 2.75d,
+	y: 4.25d,
+	text: [
+		"{q.botania.spark.desc}"
+	],
+	dependencies: [
+		"2bc0a8f1"
+	],
+	tasks: [{
+		uid: "16a1e740",
+		type: "item",
+		items: [{
+			item: "botania:spark"
+		}]
+	}],
+	rewards: [{
+		uid: "db536ef1",
+		type: "custom",
+		title: "{e2ee.quest.common}",
+		icon: {
+			id: "ftbquests:lootcrate",
+			tag: {
+				type: "common"
+			}
+		},
+		tags: [
+			"loot"
+		]
+	}]
+}

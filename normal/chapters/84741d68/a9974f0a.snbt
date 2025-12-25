@@ -1,0 +1,11 @@
+{
+	x: 2.5d,
+	y: -13.0d,
+	tasks: [{
+		uid: "802dac89",
+		type: "item",
+		items: [{
+			item: "avaritia:singularity 1 8"
+		}]
+	}]
+}

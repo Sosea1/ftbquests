@@ -1,0 +1,19 @@
+{
+	x: 5.5d,
+	y: -3.5d,
+	text: [
+		"Само начальное энергохранилище"
+	],
+	dependencies: [
+		"38f925e6"
+	],
+	tasks: [{
+		uid: "86f859e5",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:wiring_storage",
+			Damage: 2s,
+			tag: {}
+		}]
+	}]
+}

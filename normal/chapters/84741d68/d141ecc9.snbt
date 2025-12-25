@@ -1,0 +1,11 @@
+{
+	x: -2.5d,
+	y: -3.5d,
+	tasks: [{
+		uid: "f1de0eb6",
+		type: "item",
+		items: [{
+			item: "mysticalagradditions:neutronium_seeds"
+		}]
+	}]
+}

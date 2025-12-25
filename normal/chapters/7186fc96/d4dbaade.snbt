@@ -1,0 +1,18 @@
+{
+	title: "Сундук края всегда с собой",
+	x: -14.5d,
+	y: -11.5d,
+	shape: "pentagon",
+	text: [
+		"Говорят если поставить сундук края и подключить к ME системе, сделать такую сумку и пойти в шахту, можно не вернуться "
+	],
+	tasks: [{
+		uid: "d9062e48",
+		type: "item",
+		items: [{
+			item: "enderstorage:ender_pouch"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

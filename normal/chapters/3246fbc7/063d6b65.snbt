@@ -1,0 +1,33 @@
+{
+	title: "ENERGIYA",
+	icon: {
+		id: "thermalexpansion:cell",
+		tag: {
+			Energy: 50000000,
+			RSControl: 0b,
+			Level: 4b,
+			Send: 25000,
+			SideCache: [B;
+				2b,
+				2b,
+				2b,
+				2b,
+				2b,
+				2b
+			],
+			Creative: 1b,
+			Facing: 3b,
+			Recv: 25000
+		}
+	},
+	x: 7.833333333333333d,
+	y: 5.833333333333333d,
+	text: [
+		"This drink is gonna give you the boost of the century for sure."
+	],
+	tasks: [{
+		uid: "873c9bb7",
+		type: "forge_energy",
+		value: 10000000000L
+	}]
+}

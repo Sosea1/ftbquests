@@ -1,0 +1,12 @@
+{
+	x: -5.0d,
+	y: -11.0d,
+	shape: "rsquare",
+	tasks: [{
+		uid: "1142e9f4",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine3 1 4"
+		}]
+	}]
+}

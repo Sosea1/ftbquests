@@ -1,0 +1,28 @@
+{
+	title: "Чудеса селекции",
+	x: 6.0d,
+	y: -6.0d,
+	text: [
+		"Выращивание руд сильно облегчает игру, особенно если играешь с IU. Но куда же без но, для большего количества семян нужно делать каждый раз заново..."
+	],
+	dependencies: [
+		"1fa12bb7"
+	],
+	tasks: [{
+		uid: "023b41ee",
+		type: "item",
+		items: [{
+			item: "mysticalagriculture:crafting 1 4"
+		}]
+	}],
+	rewards: [{
+		uid: "ab98aba8",
+		type: "xp",
+		xp: 60
+	},
+	{
+		uid: "2742bd91",
+		type: "item",
+		item: "mysticalagriculture:draconium_seeds"
+	}]
+}

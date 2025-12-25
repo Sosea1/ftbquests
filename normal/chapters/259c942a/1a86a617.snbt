@@ -1,0 +1,23 @@
+{
+	x: -1.2d,
+	y: 1.575d,
+	text: [
+		"Автофермы! Разметить блоки, засадить грядки - не беда"
+	],
+	dependencies: [
+		"3e86795a"
+	],
+	size: 0.75d,
+	tasks: [{
+		uid: "b2f80493",
+		type: "item",
+		items: [{
+			item: "engineersdecor:factory_placer"
+		}]
+	}],
+	rewards: [{
+		uid: "ff3758a0",
+		type: "random",
+		table: 72
+	}]
+}

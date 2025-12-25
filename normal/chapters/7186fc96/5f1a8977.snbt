@@ -1,0 +1,18 @@
+{
+	title: "Все для шахтера",
+	x: -19.0d,
+	y: -11.5d,
+	shape: "heart",
+	text: [
+		"Forestry добавляет множество удобных рюкзаков для различных целей, но как правило самый полезный этот )"
+	],
+	tasks: [{
+		uid: "32c7affc",
+		type: "item",
+		items: [{
+			item: "forestry:miner_bag"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

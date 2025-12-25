@@ -1,0 +1,40 @@
+{
+	title: "Первое дерево",
+	disable_toast: 1b,
+	x: 2.0d,
+	y: -1.5d,
+	text: [
+		"Этот мир полон нового в том числе и деревьев. Теперь гуляя по миру ты можешь встретить как обычные так и новые деревья которые имеют, более реалистичный вид. Так же скажу по секрету они постоянно медленно растут, если за ними проследить :)"
+	],
+	dependencies: [
+		"033afa43"
+	],
+	tasks: [{
+		uid: "c7efd263",
+		type: "item",
+		items: [{
+			id: "itemfilters:filter",
+			tag: {
+				display: {
+					Name: "Any logWood"
+				}
+			},
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "logWood"
+				}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "c3825c84",
+		type: "xp",
+		xp: 10
+	},
+	{
+		uid: "f1a6c007",
+		type: "item",
+		item: "minecraft:wooden_axe"
+	}]
+}

@@ -1,0 +1,28 @@
+{
+	title: "Сумасшедствие и только",
+	x: 7.5d,
+	y: -6.5d,
+	text: [
+		"Не думал я что возможно получить хотя-бы второй уровень, но ты превзошел все мои ожидания. Держи приз :)"
+	],
+	dependencies: [
+		"1fa12bb7"
+	],
+	tasks: [{
+		uid: "ffa4534b",
+		type: "item",
+		items: [{
+			item: "environmentaltech:void_ore_miner_cont_6"
+		}]
+	}],
+	rewards: [{
+		uid: "e09071a8",
+		type: "xp",
+		xp: 60
+	},
+	{
+		uid: "e3770d8e",
+		type: "item",
+		item: "environmentaltech:solar_cont_6"
+	}]
+}

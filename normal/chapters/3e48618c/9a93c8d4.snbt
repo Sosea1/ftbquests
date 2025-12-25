@@ -1,0 +1,29 @@
+{
+	x: 8.0d,
+	y: 4.0d,
+	dependencies: [
+		"afa8cbc2"
+	],
+	tasks: [{
+		uid: "a4091e94",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine 1 12"
+		}]
+	}],
+	rewards: [{
+		uid: "ff8bc8a8",
+		type: "xp",
+		xp: 30
+	},
+	{
+		uid: "68d80f74",
+		type: "item",
+		item: "ic2:misc_resource 1 2"
+	},
+	{
+		uid: "32abc6fa",
+		type: "item",
+		item: "harvestcraft:chocolatedonutitem"
+	}]
+}

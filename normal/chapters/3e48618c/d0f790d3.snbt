@@ -1,0 +1,60 @@
+{
+	x: -9.0d,
+	y: -8.0d,
+	shape: "pentagon",
+	text: [
+		""
+	],
+	tasks: [{
+		uid: "5a4c7cba",
+		type: "item",
+		items: [{
+			id: "ic2:quantum_boots",
+			Damage: 26s,
+			tag: {
+				charge: 0.0d
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "099b6ff4",
+		type: "item",
+		items: [{
+			id: "ic2:quantum_leggings",
+			Damage: 26s,
+			tag: {
+				charge: 0.0d
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "0cccf2a2",
+		type: "item",
+		items: [{
+			id: "ic2:quantum_chestplate",
+			Damage: 26s,
+			tag: {
+				charge: 0.0d
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "569e2b88",
+		type: "item",
+		items: [{
+			id: "ic2:quantum_helmet",
+			Damage: 26s,
+			tag: {
+				charge: 0.0d
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

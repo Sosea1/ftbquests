@@ -1,0 +1,14 @@
+{
+	x: 13.5d,
+	y: 4.5d,
+	dependencies: [
+		"ce94ef33"
+	],
+	tasks: [{
+		uid: "31fdda5f",
+		type: "item",
+		items: [{
+			item: "bhc:green_heart_canister"
+		}]
+	}]
+}

@@ -1,0 +1,20 @@
+{
+	title: "Универсальный инструмент",
+	x: -5.5d,
+	y: 0.0d,
+	text: [
+		"Мультитул как швейцарский нож, вроде и все умеет, но ломается быстро :)"
+	],
+	dependencies: [
+		"d353c2ee"
+	],
+	tasks: [{
+		uid: "edd1ac7c",
+		type: "item",
+		items: [{
+			item: "mekanismtools:ironpaxel"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

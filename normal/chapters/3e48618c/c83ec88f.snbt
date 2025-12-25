@@ -1,0 +1,12 @@
+{
+	x: 28.0d,
+	y: -3.5d,
+	shape: "diamond",
+	tasks: [{
+		uid: "e4f4c157",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:upgrademodules 1 9"
+		}]
+	}]
+}

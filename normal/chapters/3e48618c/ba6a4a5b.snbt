@@ -1,0 +1,47 @@
+{
+	x: 1.5d,
+	y: -15.5d,
+	text: [
+		"Стержни из синтезированных радиактивных элементов"
+	],
+	tasks: [{
+		uid: "faec42cc",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:reactormendeleviumsimple",
+			tag: {
+				advDmg: 0
+			}
+		}]
+	},
+	{
+		uid: "3e3d70d4",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:reactorberkeliumsimple",
+			tag: {
+				advDmg: 0
+			}
+		}]
+	},
+	{
+		uid: "9bd9bb08",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:reactoreinsteiniumsimple",
+			tag: {
+				advDmg: 0
+			}
+		}]
+	},
+	{
+		uid: "12a6d576",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:reactoruran233simple",
+			tag: {
+				advDmg: 0
+			}
+		}]
+	}]
+}

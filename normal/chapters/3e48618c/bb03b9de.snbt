@@ -1,0 +1,12 @@
+{
+	x: -7.5d,
+	y: 7.0d,
+	shape: "diamond",
+	tasks: [{
+		uid: "4472333b",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:baseore 1 10"
+		}]
+	}]
+}

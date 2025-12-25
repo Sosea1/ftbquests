@@ -1,0 +1,12 @@
+{
+	x: 26.5d,
+	y: -9.0d,
+	shape: "square",
+	tasks: [{
+		uid: "d34647a2",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:itemcoolupgrade 1 1"
+		}]
+	}]
+}

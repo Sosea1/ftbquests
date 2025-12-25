@@ -1,0 +1,17 @@
+{
+	x: 13.0d,
+	y: -5.0d,
+	text: [
+		"Начинаем производить &6Солнечную энергию!"
+	],
+	dependencies: [
+		"30057c83"
+	],
+	tasks: [{
+		uid: "76b43eb4",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:se_gen"
+		}]
+	}]
+}

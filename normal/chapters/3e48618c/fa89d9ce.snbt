@@ -1,0 +1,18 @@
+{
+	x: -1.0d,
+	y: -2.5d,
+	shape: "gear",
+	text: [
+		"Начинаем делать механизмы"
+	],
+	dependencies: [
+		"c31686c1"
+	],
+	tasks: [{
+		uid: "1293e94a",
+		type: "item",
+		items: [{
+			item: "ic2:resource 1 12"
+		}]
+	}]
+}

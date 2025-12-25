@@ -1,0 +1,13 @@
+{
+	title: "Don't Die",
+	icon: "mod_lavacow:undyingheart",
+	x: 10.166666666666666d,
+	y: 4.666666666666667d,
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "8a6852e3",
+		type: "stat",
+		stat: "stat.timeSinceDeath",
+		value: 10000000
+	}]
+}

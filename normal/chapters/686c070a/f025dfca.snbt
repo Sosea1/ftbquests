@@ -1,0 +1,30 @@
+{
+	title: "Разлетаются молекулы на атомы",
+	x: 12.5d,
+	y: -3.5d,
+	text: [
+		"Ты это видел, а что с крафтом? Но не будем о грустном, так ведь куда интереснее, зато теперь у тебя один из лучших инструментов, кайфуй!"
+	],
+	dependencies: [
+		"1fa12bb7"
+	],
+	tasks: [{
+		uid: "592bcdce",
+		type: "item",
+		items: [{
+			item: "mekanism:atomicdisassembler"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "209a2415",
+		type: "xp",
+		xp: 60
+	},
+	{
+		uid: "06b23a43",
+		type: "item",
+		item: "mekanism:balloon 1 14"
+	}]
+}

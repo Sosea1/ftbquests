@@ -1,0 +1,11 @@
+{
+	x: -3.0d,
+	y: 1.5d,
+	tasks: [{
+		uid: "8c8a0c89",
+		type: "item",
+		items: [{
+			item: "mekanism:energyupgrade"
+		}]
+	}]
+}

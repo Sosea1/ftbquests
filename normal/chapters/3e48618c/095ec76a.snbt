@@ -1,0 +1,20 @@
+{
+	x: 9.5d,
+	y: 12.0d,
+	shape: "diamond",
+	dependencies: [
+		"81e4987d"
+	],
+	tasks: [{
+		uid: "f8f23f88",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:adronrotor",
+			tag: {
+				advDmg: 0
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

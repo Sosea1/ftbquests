@@ -1,0 +1,32 @@
+{
+	title: "Конец?",
+	x: 10.5d,
+	y: -5.5d,
+	text: [
+		"Получив топовый источник энергии можно считать, что ты пршел мод IU, Чтож не унывай, всяко ты сделал в нем еще не все, да и есть множество других модов"
+	],
+	dependencies: [
+		"1fa12bb7"
+	],
+	tasks: [{
+		uid: "8e07f608",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:machines 1 13"
+		}]
+	}],
+	rewards: [{
+		uid: "29be45dc",
+		type: "xp",
+		xp: 60
+	},
+	{
+		uid: "b78f2955",
+		type: "item",
+		item: {
+			id: "industrialupgrade:wiring_chargepad",
+			Damage: 9s,
+			tag: {}
+		}
+	}]
+}

@@ -1,0 +1,18 @@
+{
+	title: "То что захочет каждый",
+	x: -8.5d,
+	y: -11.5d,
+	shape: "square",
+	text: [
+		"Огромные хранилища, позволяющие хранить не много видов различных предметов, зато количество тебя порадует "
+	],
+	tasks: [{
+		uid: "bad06fa9",
+		type: "item",
+		items: [{
+			item: "dankstorage:dank_1"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

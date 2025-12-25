@@ -1,0 +1,20 @@
+{
+	title: "&c&k 31254543",
+	x: 15.0d,
+	y: -3.5d,
+	shape: "rsquare",
+	text: [
+		"&5Ты не сможешь это сделать..."
+	],
+	dependencies: [
+		"ff7ce963"
+	],
+	size: 1.5d,
+	tasks: [{
+		uid: "36a90900",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:machines 1 13"
+		}]
+	}]
+}

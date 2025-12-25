@@ -1,0 +1,12 @@
+{
+	x: 14.5d,
+	y: 1.0d,
+	tasks: [{
+		uid: "e1f1d96c",
+		type: "item",
+		items: [{
+			item: "mekanism:balloon"
+		}],
+		ignore_damage: 1b
+	}]
+}

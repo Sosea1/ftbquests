@@ -1,0 +1,17 @@
+{
+	x: -2.5d,
+	y: -12.0d,
+	text: [
+		"Обогащает предметы"
+	],
+	dependencies: [
+		"8a80063c"
+	],
+	tasks: [{
+		uid: "903114b7",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine1 1 10"
+		}]
+	}]
+}

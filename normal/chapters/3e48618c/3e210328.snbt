@@ -1,0 +1,27 @@
+{
+	x: -0.55d,
+	y: -13.75d,
+	shape: "diamond",
+	text: [
+		"Улучшенная версия реактора, имеет больше ячеек"
+	],
+	dependencies: [
+		"8a80063c"
+	],
+	size: 1.1d,
+	tasks: [{
+		uid: "6b4c9dfc",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine1 1 7"
+		}]
+	},
+	{
+		uid: "989958ef",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:adv_chamber"
+		}],
+		count: 6L
+	}]
+}

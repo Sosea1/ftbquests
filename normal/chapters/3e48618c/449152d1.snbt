@@ -1,0 +1,60 @@
+{
+	x: -6.0d,
+	y: -8.0d,
+	shape: "pentagon",
+	text: [
+		"Это было посложнее"
+	],
+	tasks: [{
+		uid: "bb20f096",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:itemarmornanohelmet",
+			Damage: 27s,
+			tag: {
+				ID_Item: 2147483647
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "15600ff4",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:itemarmornanochestplate",
+			Damage: 27s,
+			tag: {
+				ID_Item: 2147483647
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "802b2f26",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:itemarmornanolegs",
+			Damage: 27s,
+			tag: {
+				ID_Item: 2147483647
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "8f2267a7",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:itemarmornanoboots",
+			Damage: 27s,
+			tag: {
+				ID_Item: 2147483647
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

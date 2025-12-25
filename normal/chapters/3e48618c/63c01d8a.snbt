@@ -1,0 +1,23 @@
+{
+	x: 8.5d,
+	y: -2.0d,
+	text: [
+		"Используйте, пока не сделаете &bЭлектрический нагреватель. &fТакже можно иcпользовать для нагрева &7Доменной печи"
+	],
+	dependencies: [
+		"efccd3c9"
+	],
+	tasks: [{
+		uid: "6e3fd2ea",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine3 1 6"
+		}]
+	}],
+	rewards: [{
+		uid: "5ed7a8f4",
+		type: "item",
+		item: "ic2:crafting 1 1",
+		count: 3
+	}]
+}

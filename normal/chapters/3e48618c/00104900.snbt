@@ -1,0 +1,17 @@
+{
+	x: -2.5d,
+	y: -3.5d,
+	text: [
+		"Позволяет производить пластины за счёт электричество"
+	],
+	dependencies: [
+		"fa89d9ce"
+	],
+	tasks: [{
+		uid: "655f4cd9",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:moremachine2"
+		}]
+	}]
+}

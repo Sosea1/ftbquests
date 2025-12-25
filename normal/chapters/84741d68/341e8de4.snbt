@@ -1,0 +1,11 @@
+{
+	x: -3.0d,
+	y: -10.0d,
+	tasks: [{
+		uid: "3ae9c941",
+		type: "item",
+		items: [{
+			item: "avaritia:singularity 1 4"
+		}]
+	}]
+}

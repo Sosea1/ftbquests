@@ -1,0 +1,14 @@
+{
+	x: -10.0d,
+	y: -11.0d,
+	text: [
+		"Снимает модули"
+	],
+	tasks: [{
+		uid: "b8efc305",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine3 1 8"
+		}]
+	}]
+}

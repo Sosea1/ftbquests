@@ -1,0 +1,17 @@
+{
+	x: 6.5d,
+	y: 4.5d,
+	text: [
+		"Требуется для крафта каждого базового механизма"
+	],
+	dependencies: [
+		"c7aa0908"
+	],
+	tasks: [{
+		uid: "67bd4f16",
+		type: "item",
+		items: [{
+			item: "ic2:crafting 1 6"
+		}]
+	}]
+}

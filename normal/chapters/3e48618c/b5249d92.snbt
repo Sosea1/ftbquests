@@ -1,0 +1,15 @@
+{
+	x: 21.5d,
+	y: 3.0d,
+	shape: "diamond",
+	dependencies: [
+		"7bef2dad"
+	],
+	tasks: [{
+		uid: "2b6165ed",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:universal_cable_item 1 1"
+		}]
+	}]
+}

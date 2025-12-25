@@ -1,0 +1,15 @@
+{
+	x: 7.5d,
+	y: -12.0d,
+	shape: "diamond",
+	dependencies: [
+		"7423f0b0"
+	],
+	tasks: [{
+		uid: "0a7bc13d",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine 1 3"
+		}]
+	}]
+}

@@ -1,0 +1,15 @@
+{
+	title: "&eУлучшенная схемка",
+	x: 8.5d,
+	y: -3.5d,
+	dependencies: [
+		"efccd3c9"
+	],
+	tasks: [{
+		uid: "04e4ceda",
+		type: "item",
+		items: [{
+			item: "ic2:crafting 1 2"
+		}]
+	}]
+}

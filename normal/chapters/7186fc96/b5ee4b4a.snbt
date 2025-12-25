@@ -1,0 +1,32 @@
+{
+	title: "Большие рюкзаки с модулями",
+	x: -13.0d,
+	y: -11.5d,
+	shape: "diamond",
+	text: [
+		"Как Iron Backpack только лучше, наверное..."
+	],
+	tasks: [{
+		uid: "695d95c9",
+		type: "item",
+		items: [{
+			id: "v0idssmartbackpacks:backpack",
+			ForgeCaps: {
+				Parent: {
+					"vsb:inventory": {
+						Items: [],
+						Size: 18
+					},
+					"vsb:upgrades": {
+						Items: [],
+						Size: 5
+					},
+					color: 1481884,
+					maxEnergy: 0,
+					energy: 0
+				}
+			}
+		}],
+		ignore_nbt: 1b
+	}]
+}

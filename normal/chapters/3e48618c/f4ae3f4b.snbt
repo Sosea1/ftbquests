@@ -1,0 +1,19 @@
+{
+	x: 13.5d,
+	y: 8.0d,
+	dependencies: [
+		"1ffbcec5"
+	],
+	tasks: [{
+		uid: "ad576981",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:water_iridium",
+			tag: {
+				advDmg: 0
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

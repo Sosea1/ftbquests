@@ -1,0 +1,12 @@
+{
+	x: 13.5d,
+	y: 1.0d,
+	tasks: [{
+		uid: "3e5e8027",
+		type: "item",
+		items: [{
+			item: "mekanism:glowpanel"
+		}],
+		ignore_damage: 1b
+	}]
+}

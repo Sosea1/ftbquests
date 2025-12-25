@@ -1,0 +1,20 @@
+{
+	x: 9.5d,
+	y: 8.0d,
+	shape: "diamond",
+	dependencies: [
+		"e6175d0e"
+	],
+	tasks: [{
+		uid: "5905feef",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:rotor_carbon",
+			tag: {
+				advDmg: 0
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

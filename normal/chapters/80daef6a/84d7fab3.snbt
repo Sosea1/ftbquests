@@ -1,0 +1,12 @@
+{
+	x: 0.0d,
+	y: -4.0d,
+	tasks: [{
+		uid: "c5ac0ff1",
+		type: "item",
+		items: [{
+			item: "xtones:base"
+		}],
+		ignore_nbt: 2b
+	}]
+}

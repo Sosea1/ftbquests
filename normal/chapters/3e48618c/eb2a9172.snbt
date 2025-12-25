@@ -1,0 +1,14 @@
+{
+	x: 13.0d,
+	y: -7.0d,
+	dependencies: [
+		"608216fb"
+	],
+	tasks: [{
+		uid: "ed153713",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:imp_se_gen"
+		}]
+	}]
+}

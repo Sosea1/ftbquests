@@ -1,0 +1,15 @@
+{
+	x: -14.0d,
+	y: -7.5d,
+	tasks: [{
+		uid: "7e149796",
+		type: "item",
+		items: [{
+			id: "aeadditions:storage.gas.portable",
+			tag: {
+				fuzzyMode: "IGNORE_ALL"
+			}
+		}],
+		ignore_nbt: 1b
+	}]
+}

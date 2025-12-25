@@ -1,0 +1,15 @@
+{
+	title: "&5Cпектральная схемка",
+	x: 11.5d,
+	y: -3.5d,
+	dependencies: [
+		"af5b7173"
+	],
+	tasks: [{
+		uid: "8bcc3366",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:circuit 1 11"
+		}]
+	}]
+}

@@ -1,0 +1,24 @@
+{
+	x: -1.1d,
+	y: -14.3d,
+	shape: "diamond",
+	dependencies: [
+		"3e210328"
+	],
+	size: 1.1d,
+	tasks: [{
+		uid: "bfd500ce",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine1 1 8"
+		}]
+	},
+	{
+		uid: "fa6547ff",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:imp_chamber"
+		}],
+		count: 6L
+	}]
+}

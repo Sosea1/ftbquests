@@ -1,0 +1,12 @@
+{
+	x: 13.5d,
+	y: 2.0d,
+	tasks: [{
+		uid: "a1cb89c7",
+		type: "item",
+		items: [{
+			item: "mekanism:plasticblock"
+		}],
+		ignore_damage: 1b
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	x: 12.5d,
+	y: 9.0d,
+	dependencies: [
+		"ebf2357a"
+	],
+	tasks: [{
+		uid: "7c8d6630",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:water_spectral",
+			tag: {
+				advDmg: 0
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

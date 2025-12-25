@@ -1,0 +1,20 @@
+{
+	x: 4.5d,
+	y: -7.0d,
+	text: [
+		"Подводное дыхание, ночное видение, защита от голода, может что-то еще?)"
+	],
+	dependencies: [
+		"811e505c"
+	],
+	tasks: [{
+		uid: "629c6c7d",
+		type: "item",
+		items: [{
+			id: "avaritia:infinity_helmet",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

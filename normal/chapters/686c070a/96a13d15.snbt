@@ -1,0 +1,25 @@
+{
+	x: 6.0d,
+	y: 5.0d,
+	dependencies: [
+		"1fa12bb7"
+	],
+	tasks: [{
+		uid: "34127748",
+		type: "item",
+		items: [{
+			item: "extrautils2:angelring 1 1"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "99f254dd",
+		type: "xp",
+		xp: 60
+	},
+	{
+		uid: "1fbb5a7e",
+		type: "item",
+		item: "deliciousdelights:orange_lollipop"
+	}]
+}

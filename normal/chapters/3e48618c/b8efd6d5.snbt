@@ -1,0 +1,17 @@
+{
+	x: 18.0d,
+	y: -0.5d,
+	text: [
+		"Как-то их слишком много..."
+	],
+	dependencies: [
+		"c1ad8a5a"
+	],
+	tasks: [{
+		uid: "67e3f3b6",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:machines 1 3"
+		}]
+	}]
+}

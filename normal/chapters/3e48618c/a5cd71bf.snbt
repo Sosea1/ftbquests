@@ -1,0 +1,14 @@
+{
+	x: 4.0d,
+	y: -10.5d,
+	dependencies: [
+		"c6ad4e24"
+	],
+	tasks: [{
+		uid: "9d01b86f",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:transformer_iu 1 3"
+		}]
+	}]
+}

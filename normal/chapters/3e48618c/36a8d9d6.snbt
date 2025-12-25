@@ -1,0 +1,52 @@
+{
+	title: "&cДоменная печь",
+	x: -2.5d,
+	y: 4.0d,
+	shape: "square",
+	text: [
+		"Надо сталь!"
+	],
+	tasks: [{
+		uid: "e5de173f",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:blastfurnace"
+		}]
+	},
+	{
+		uid: "3c6a30ef",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:blastfurnace 1 1"
+		}]
+	},
+	{
+		uid: "476f3752",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:blastfurnace 1 2"
+		}]
+	},
+	{
+		uid: "e7169ad7",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:blastfurnace 1 3"
+		}]
+	},
+	{
+		uid: "54ffae00",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:blastfurnace 1 4"
+		}]
+	},
+	{
+		uid: "2936cdb1",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:blastfurnace 1 5"
+		}],
+		count: 21L
+	}]
+}

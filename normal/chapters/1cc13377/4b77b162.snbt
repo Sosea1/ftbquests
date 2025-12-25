@@ -1,0 +1,12 @@
+{
+	title: "Как такое назвать маленьким!?",
+	x: -14.5d,
+	y: -2.0d,
+	tasks: [{
+		uid: "9741bf3a",
+		type: "item",
+		items: [{
+			item: "actuallyadditions:block_giant_chest"
+		}]
+	}]
+}

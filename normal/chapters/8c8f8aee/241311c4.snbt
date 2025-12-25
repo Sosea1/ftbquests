@@ -1,0 +1,17 @@
+{
+	x: -5.5d,
+	y: -1.5d,
+	text: [
+		"Забавное облако, никто не знает зачем оно нужно"
+	],
+	dependencies: [
+		"dae9f45f"
+	],
+	tasks: [{
+		uid: "76d663f6",
+		type: "item",
+		items: [{
+			item: "actuallyadditions:block_smiley_cloud"
+		}]
+	}]
+}

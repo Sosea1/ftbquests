@@ -1,0 +1,21 @@
+{
+	title: "Стим-панк во всей красе",
+	icon: "immersiveengineering:tool",
+	x: -5.166666666666667d,
+	y: 0.8333333333333333d,
+	text: [
+		"Immersive Engineer - одна из самых старых и культовых модификаций. Мод добавляет множется мультиблочных механизмов, энергию а так же множество красивых блоков "
+	],
+	tasks: [{
+		uid: "933d989e",
+		type: "item",
+		items: [{
+			item: "minecraft:iron_ore"
+		}]
+	}],
+	rewards: [{
+		uid: "b609a3ec",
+		type: "item",
+		item: "immersiveengineering:tool"
+	}]
+}

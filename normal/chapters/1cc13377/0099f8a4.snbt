@@ -1,0 +1,12 @@
+{
+	x: -11.5d,
+	y: -2.0d,
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "456cb077",
+		type: "item",
+		items: [{
+			item: "enderstorage:ender_storage"
+		}]
+	}]
+}

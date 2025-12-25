@@ -1,0 +1,17 @@
+{
+	x: 12.0d,
+	y: 1.5d,
+	text: [
+		"Чтобы сделать любой ротор нужны лопасти, они делаются в &bСборщике Лопастей"
+	],
+	dependencies: [
+		"bb313663"
+	],
+	tasks: [{
+		uid: "af4f8df3",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine3 1 21"
+		}]
+	}]
+}

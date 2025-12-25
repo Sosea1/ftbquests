@@ -1,0 +1,15 @@
+{
+	title: "&3Квантовая схемка",
+	x: 10.5d,
+	y: -3.5d,
+	dependencies: [
+		"75af9d0a"
+	],
+	tasks: [{
+		uid: "aa9a5925",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:circuit 1 10"
+		}]
+	}]
+}

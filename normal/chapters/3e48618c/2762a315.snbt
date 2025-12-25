@@ -1,0 +1,17 @@
+{
+	x: 13.0d,
+	y: 1.5d,
+	text: [
+		"Для крафта ротора нужно сердцевина ротора, а также 4 лопасти"
+	],
+	dependencies: [
+		"b69ae92c"
+	],
+	tasks: [{
+		uid: "9dcf52bc",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine3 1 17"
+		}]
+	}]
+}

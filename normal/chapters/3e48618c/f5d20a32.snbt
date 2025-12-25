@@ -1,0 +1,17 @@
+{
+	x: 4.0d,
+	y: -3.5d,
+	text: [
+		"Если подать слишком много энергии в механизм, то он взорвётся. Трансформатор понижает входимую энергию"
+	],
+	dependencies: [
+		"f28d690a"
+	],
+	tasks: [{
+		uid: "bb849acf",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:transformer_iu 1 7"
+		}]
+	}]
+}

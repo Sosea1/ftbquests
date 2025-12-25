@@ -1,0 +1,31 @@
+{
+	x: 4.25d,
+	y: 2.0d,
+	text: [
+		"Когда нужно больше скорости !"
+	],
+	dependencies: [
+		"a4a22291"
+	],
+	tasks: [{
+		uid: "4d9748af",
+		type: "item",
+		items: [{
+			item: "environmentaltech:modifier_speed"
+		}]
+	}],
+	rewards: [{
+		uid: "53400ffa",
+		type: "custom",
+		title: "{e2ee.quest.rare}",
+		icon: {
+			id: "ftbquests:lootcrate",
+			tag: {
+				type: "rare"
+			}
+		},
+		tags: [
+			"loot"
+		]
+	}]
+}

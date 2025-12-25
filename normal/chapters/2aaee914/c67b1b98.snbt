@@ -1,0 +1,19 @@
+{
+	title: "Ветрогенератор побольше",
+	x: 6.0d,
+	y: 0.83d,
+	text: [
+		"Большой ветрогенератор, реально большой"
+	],
+	dependencies: [
+		"60557536"
+	],
+	tasks: [{
+		uid: "85dac906",
+		type: "item",
+		items: [{
+			item: "mekanismmultiblockmachine:multiblockgenerator"
+		}],
+		ignore_nbt: 1b
+	}]
+}

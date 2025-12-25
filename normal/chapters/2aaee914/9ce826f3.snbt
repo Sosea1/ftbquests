@@ -1,0 +1,14 @@
+{
+	x: 13.5d,
+	y: 5.0d,
+	tasks: [{
+		uid: "da8d5af9",
+		type: "item",
+		items: [{
+			id: "mekanism:mekasuit_helmet",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

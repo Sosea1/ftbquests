@@ -1,0 +1,17 @@
+{
+	x: 18.5d,
+	y: -16.0d,
+	text: [
+		"Хранит в себе QE"
+	],
+	dependencies: [
+		"b954fc6e"
+	],
+	tasks: [{
+		uid: "2bee67cb",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine3 1 61"
+		}]
+	}]
+}

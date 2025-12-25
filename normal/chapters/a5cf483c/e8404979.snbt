@@ -1,0 +1,30 @@
+{
+	title: "{greedycraft.quest.e8404979.title}",
+	x: 6.5d,
+	y: -2.0d,
+	description: "{greedycraft.quest.e8404979.desc}",
+	dependencies: [
+		"3fa4c940",
+		"3ee1ac1a"
+	],
+	tasks: [{
+		uid: "b7efee2a",
+		type: "item",
+		items: [{
+			id: "astralsorcery:blocklens",
+			tag: {
+				astralsorcery: {
+					crystalProperties: {
+						collectiveCapability: 100,
+						size: 900,
+						fract: 0,
+						purity: 100,
+						sizeOverride: -1
+					}
+				}
+			}
+		}],
+		ignore_nbt: 1b,
+		only_from_crafting: 0b
+	}]
+}

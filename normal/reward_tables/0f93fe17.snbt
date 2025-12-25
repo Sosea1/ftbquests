@@ -1,0 +1,39 @@
+{
+	title: "Награды IE",
+	icon: {
+		id: "ftbquests:lootcrate",
+		tag: {
+			type: "ftbuniversity_spawners_rewards1"
+		}
+	},
+	loot_size: 1,
+	rewards: [{
+		item: "immersiveengineering:connector 1 9"
+	},
+	{
+		item: "immersiveengineering:wooden_device1 1 4"
+	},
+	{
+		item: "immersiveengineering:material 1 2"
+	},
+	{
+		item: "immersiveengineering:material 1 9"
+	},
+	{
+		item: "thermalfoundation:material 1 132",
+		count: 2
+	},
+	{
+		item: "thermalfoundation:material 1 161",
+		count: 2
+	},
+	{
+		xp: 25,
+		type: "xp",
+		weight: 3
+	},
+	{
+		item: "minecraft:iron_ingot",
+		count: 4
+	}]
+}

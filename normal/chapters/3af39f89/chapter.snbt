@@ -1,0 +1,24 @@
+{
+	title: "Thermal Expansion (tier 2)",
+	icon: {
+		id: "thermalexpansion:machine",
+		Damage: 3s,
+		tag: {
+			Energy: 0,
+			Facing: 3b,
+			RSControl: 0b,
+			Level: 0b,
+			SideCache: [B;
+				3b,
+				1b,
+				2b,
+				2b,
+				2b,
+				2b
+			]
+		}
+	},
+	always_invisible: 0b,
+	group: 1751910154,
+	default_quest_shape: ""
+}

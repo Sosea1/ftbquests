@@ -1,0 +1,50 @@
+{
+	title: "Вперед к упятерению руд!",
+	x: 12.0d,
+	y: -5.0d,
+	text: [
+		"Удвоение, утроение, пыльки.... Пффф, такого мало для Mekanism. Получать в пять раз больше руд как же это приятно."
+	],
+	dependencies: [
+		"1fa12bb7"
+	],
+	tasks: [{
+		uid: "2a1e50bf",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 8"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "6bfd8696",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 7"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "5b96b049",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 6"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "d3d98c40",
+		type: "item",
+		item: {
+			id: "redstonerepository:tool.excavator_gelid",
+			tag: {
+				Energy: 0
+			}
+		}
+	},
+	{
+		uid: "7b52e02e",
+		type: "xp",
+		xp: 60
+	}]
+}

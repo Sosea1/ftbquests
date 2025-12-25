@@ -1,0 +1,23 @@
+{
+	x: -1.2d,
+	y: 2.6999999999999997d,
+	text: [
+		"Рубить лес весело, но приходит время, когда рубить его надоедает. Представляю вашему вниманию механизм для ленивых!"
+	],
+	dependencies: [
+		"3e86795a"
+	],
+	size: 0.75d,
+	tasks: [{
+		uid: "860b4b47",
+		type: "item",
+		items: [{
+			item: "engineersdecor:small_tree_cutter"
+		}]
+	}],
+	rewards: [{
+		uid: "f4d2345d",
+		type: "random",
+		table: 72
+	}]
+}

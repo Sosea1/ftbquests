@@ -1,0 +1,16 @@
+{
+	title: "{greedycraft.quest.fd7ee13f.title}",
+	x: 4.0d,
+	y: 4.0d,
+	description: "{greedycraft.quest.fd7ee13f.desc}",
+	dependencies: [
+		"019a77ed"
+	],
+	tasks: [{
+		uid: "39642e34",
+		type: "item",
+		items: [{
+			item: "astralsorcery:blockattunementaltar"
+		}]
+	}]
+}

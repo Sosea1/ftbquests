@@ -1,0 +1,15 @@
+{
+	title: "&8Нано схемка",
+	x: 9.5d,
+	y: -3.5d,
+	dependencies: [
+		"51cab6f4"
+	],
+	tasks: [{
+		uid: "10262116",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:circuit 1 9"
+		}]
+	}]
+}

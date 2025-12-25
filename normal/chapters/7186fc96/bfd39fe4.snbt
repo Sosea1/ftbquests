@@ -1,0 +1,17 @@
+{
+	x: -8.5d,
+	y: -15.5d,
+	shape: "square",
+	dependencies: [
+		"9f799755"
+	],
+	tasks: [{
+		uid: "11fa1948",
+		type: "item",
+		items: [{
+			item: "dankstorage:dank_5"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

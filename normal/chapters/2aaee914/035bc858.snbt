@@ -1,0 +1,15 @@
+{
+	x: 0.0d,
+	y: -12.5d,
+	dependencies: [
+		"dd652516"
+	],
+	tasks: [{
+		uid: "9e15c5f8",
+		type: "item",
+		items: [{
+			item: "mekanismecoenergistics:avaritiagenerator 1 2"
+		}],
+		ignore_nbt: 1b
+	}]
+}

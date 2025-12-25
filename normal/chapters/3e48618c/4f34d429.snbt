@@ -1,0 +1,84 @@
+{
+	x: 2.5d,
+	y: -15.5d,
+	tasks: [{
+		uid: "71c81fa9",
+		type: "item",
+		items: [{
+			id: "ic2:uranium_fuel_rod",
+			tag: {
+				advDmg: 0
+			}
+		}]
+	},
+	{
+		uid: "d93929cf",
+		type: "item",
+		items: [{
+			id: "ic2:mox_fuel_rod",
+			tag: {
+				advDmg: 0
+			}
+		}]
+	},
+	{
+		uid: "8d0647dd",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:reactorcuriumsimple",
+			tag: {
+				advDmg: 0
+			}
+		}]
+	},
+	{
+		uid: "f6e8ccdd",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:reactortoriysimple",
+			tag: {
+				advDmg: 0
+			}
+		}]
+	},
+	{
+		uid: "059e5584",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:reactorcaliforniasimple",
+			tag: {
+				advDmg: 0
+			}
+		}]
+	},
+	{
+		uid: "3cf504ec",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:reactoramericiumsimple",
+			tag: {
+				advDmg: 0
+			}
+		}]
+	},
+	{
+		uid: "3f18a0a8",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:reactorneptuniumsimple",
+			tag: {
+				advDmg: 0
+			}
+		}]
+	},
+	{
+		uid: "f491405d",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:reactorprotonsimple",
+			tag: {
+				advDmg: 0
+			}
+		}]
+	}]
+}

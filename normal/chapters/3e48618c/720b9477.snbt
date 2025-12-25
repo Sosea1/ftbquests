@@ -1,0 +1,13 @@
+{
+	title: "&l&aМодули для панелей",
+	x: 26.0d,
+	y: -6.5d,
+	shape: "diamond",
+	tasks: [{
+		uid: "9aab6f31",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:additionmodule 1 9"
+		}]
+	}]
+}

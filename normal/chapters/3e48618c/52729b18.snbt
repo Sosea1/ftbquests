@@ -1,0 +1,26 @@
+{
+	x: 13.5d,
+	y: -11.0d,
+	shape: "rsquare",
+	text: [
+		"Это было сложно!"
+	],
+	dependencies: [
+		"e646e447",
+		"0597cee6",
+		"b3eba6d8",
+		"19307d15",
+		"fbd6b8ee",
+		"5c3a0613",
+		"aab9fc24",
+		"9ae98816"
+	],
+	size: 1.2d,
+	tasks: [{
+		uid: "60f32017",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:combiner_solid_matter"
+		}]
+	}]
+}

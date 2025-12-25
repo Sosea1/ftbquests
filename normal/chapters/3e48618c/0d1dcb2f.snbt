@@ -1,0 +1,17 @@
+{
+	x: 7.0d,
+	y: -6.5d,
+	text: [
+		"Это было не просто..."
+	],
+	dependencies: [
+		"f7d801f4"
+	],
+	tasks: [{
+		uid: "f63c7ad9",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine1 1 3"
+		}]
+	}]
+}

@@ -1,0 +1,17 @@
+{
+	x: -2.5d,
+	y: -0.5d,
+	text: [
+		"Переплавляет предметы за счёт &bэлектричество"
+	],
+	dependencies: [
+		"fa89d9ce"
+	],
+	tasks: [{
+		uid: "3cfd30cc",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:simplemachine 1 2"
+		}]
+	}]
+}

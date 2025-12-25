@@ -1,0 +1,17 @@
+{
+	title: "{greedycraft.quest.64609cf0.title}",
+	x: 1.5d,
+	y: -2.0d,
+	description: "{greedycraft.quest.64609cf0.desc}",
+	dependencies: [
+		"4f8c9539",
+		"630fdbee"
+	],
+	tasks: [{
+		uid: "331f89d8",
+		type: "item",
+		items: [{
+			item: "astralsorcery:blockwell"
+		}]
+	}]
+}

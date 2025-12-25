@@ -1,0 +1,14 @@
+{
+	x: 17.5d,
+	y: -14.0d,
+	text: [
+		"Из EU энергии делает квантовую энергию"
+	],
+	tasks: [{
+		uid: "62877098",
+		type: "item",
+		items: [{
+			item: "powerutils:powerutils 1 3"
+		}]
+	}]
+}

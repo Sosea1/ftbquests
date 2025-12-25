@@ -1,0 +1,22 @@
+{
+	x: -1.8333333333333335d,
+	y: 3.5d,
+	text: [
+		"Вращение в энергияю"
+	],
+	dependencies: [
+		"3e86795a"
+	],
+	tasks: [{
+		uid: "7afa9b6e",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_device1 1 2"
+		}]
+	}],
+	rewards: [{
+		uid: "890d2704",
+		type: "random",
+		table: 72
+	}]
+}

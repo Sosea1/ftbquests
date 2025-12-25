@@ -1,0 +1,15 @@
+{
+	title: "Что произойдет если сжимать верстак?",
+	x: -1.0d,
+	y: -5.5d,
+	text: [
+		"Avaritia - по настоящему легендарный мод для End Game стадии развития, когда есть все, и время и терпение..."
+	],
+	tasks: [{
+		uid: "dce9659b",
+		type: "item",
+		items: [{
+			item: "avaritia:extreme_crafting_table"
+		}]
+	}]
+}

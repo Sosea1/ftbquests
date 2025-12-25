@@ -1,0 +1,14 @@
+{
+	x: 12.5d,
+	y: -17.0d,
+	text: [
+		"Делает из материи различные предметы. JEI"
+	],
+	tasks: [{
+		uid: "74e24156",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine3 1 34"
+		}]
+	}]
+}

@@ -1,0 +1,25 @@
+{
+	x: 8.0d,
+	y: 2.0d,
+	dependencies: [
+		"1852ee88"
+	],
+	tasks: [{
+		uid: "2b98bf15",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine 1 10"
+		}]
+	}],
+	rewards: [{
+		uid: "fec541de",
+		type: "item",
+		item: "ic2:dust 1 5",
+		count: 6
+	},
+	{
+		uid: "4ed4c3b2",
+		type: "xp",
+		xp: 20
+	}]
+}

@@ -1,0 +1,17 @@
+{
+	x: 17.5d,
+	y: -15.0d,
+	text: [
+		"Проводит квантовую энергию"
+	],
+	dependencies: [
+		"85b7da01"
+	],
+	tasks: [{
+		uid: "9b81246b",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:qe_iu_item"
+		}]
+	}]
+}

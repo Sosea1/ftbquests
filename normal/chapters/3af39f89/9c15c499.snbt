@@ -1,0 +1,19 @@
+{
+	title: "Много удобных механизмов",
+	icon: "thermalfoundation:wrench",
+	x: 7.166666666666667d,
+	y: 0.8333333333333333d,
+	text: [
+		"Большой мод с кучей машин и предметов"
+	],
+	size: 1.3333333333333333d,
+	tasks: [{
+		uid: "524042d7",
+		type: "checkmark"
+	}],
+	rewards: [{
+		uid: "4b7a21a1",
+		type: "item",
+		item: "thermalfoundation:wrench"
+	}]
+}

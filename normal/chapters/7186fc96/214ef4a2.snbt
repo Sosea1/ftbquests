@@ -1,0 +1,15 @@
+{
+	x: -16.0d,
+	y: -8.5d,
+	tasks: [{
+		uid: "fb8f1cfd",
+		type: "item",
+		items: [{
+			id: "aeadditions:storage.fluid.portable",
+			tag: {
+				fuzzyMode: "IGNORE_ALL"
+			}
+		}],
+		ignore_nbt: 1b
+	}]
+}

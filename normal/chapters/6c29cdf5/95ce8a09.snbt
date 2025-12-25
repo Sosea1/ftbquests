@@ -1,0 +1,35 @@
+{
+	title: "{q.botania.endoflame.name}",
+	x: 0.0d,
+	y: 10.0d,
+	text: [
+		"{q.botania.endoflame.desc}"
+	],
+	dependencies: [
+		"cc984e46"
+	],
+	tasks: [{
+		uid: "a1367de7",
+		type: "item",
+		items: [{
+			id: "botania:specialflower",
+			tag: {
+				type: "endoflame"
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "3c6eb728",
+		type: "custom",
+		title: "{e2ee.quest.common}",
+		icon: {
+			id: "ftbquests:lootcrate",
+			tag: {
+				type: "common"
+			}
+		},
+		tags: [
+			"loot"
+		]
+	}]
+}

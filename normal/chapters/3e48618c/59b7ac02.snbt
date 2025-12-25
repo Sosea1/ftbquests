@@ -1,0 +1,21 @@
+{
+	x: -8.0d,
+	y: -9.5d,
+	shape: "pentagon",
+	text: [
+		"Вот это я понимаю бур!"
+	],
+	tasks: [{
+		uid: "17524821",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:ultddrill",
+			Damage: 27s,
+			tag: {
+				ID_Item: 2147483647
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

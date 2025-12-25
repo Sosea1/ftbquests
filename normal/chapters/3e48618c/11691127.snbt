@@ -1,0 +1,17 @@
+{
+	x: -2.5d,
+	y: -1.5d,
+	text: [
+		"Дробит руды 1к2"
+	],
+	dependencies: [
+		"fa89d9ce"
+	],
+	tasks: [{
+		uid: "b94fcc14",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:simplemachine"
+		}]
+	}]
+}

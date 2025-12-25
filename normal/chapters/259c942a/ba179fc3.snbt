@@ -1,0 +1,45 @@
+{
+	title: "Низкое напряжение",
+	icon: "immersiveengineering:wirecoil",
+	x: -5.166666666666667d,
+	y: 2.166666666666667d,
+	text: [
+		"Базовые предметы низкого напряжения"
+	],
+	dependencies: [
+		"1c4deb33"
+	],
+	tasks: [{
+		uid: "9b937bfd",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_device0"
+		}]
+	},
+	{
+		uid: "fd24e0d5",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:wirecoil"
+		}]
+	},
+	{
+		uid: "f68869fa",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:connector"
+		}]
+	},
+	{
+		uid: "237b5b4f",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:connector 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "540ba3c5",
+		type: "random",
+		table: 72
+	}]
+}

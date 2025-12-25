@@ -1,0 +1,20 @@
+{
+	x: 9.5d,
+	y: 10.0d,
+	shape: "diamond",
+	dependencies: [
+		"bf41b419"
+	],
+	tasks: [{
+		uid: "8493164a",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:myphical",
+			tag: {
+				advDmg: 0
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

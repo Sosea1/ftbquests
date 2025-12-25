@@ -1,0 +1,11 @@
+{
+	x: 0.5d,
+	y: -3.0d,
+	tasks: [{
+		uid: "e0fb60d0",
+		type: "item",
+		items: [{
+			item: "dawnoftimebuilder:oak_beam"
+		}]
+	}]
+}

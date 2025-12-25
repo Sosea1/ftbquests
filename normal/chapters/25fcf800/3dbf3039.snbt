@@ -1,0 +1,34 @@
+{
+	title: "Зачем майнить землю?",
+	x: 8.25d,
+	y: 2.0d,
+	text: [
+		"Ситуации бывают разные и порой может пригодиться и такой бур, с помощью него можно добывать множество базовых камней.",
+		"Все это работает даже на ресурсы в других измерениях!"
+	],
+	dependencies: [
+		"b2bc3ad7"
+	],
+	tasks: [{
+		uid: "f086387a",
+		type: "item",
+		items: [{
+			item: "environmentaltech:void_res_miner_cont_1"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "cd55d018",
+		type: "custom",
+		title: "{e2ee.quest.rare}",
+		icon: {
+			id: "ftbquests:lootcrate",
+			tag: {
+				type: "rare"
+			}
+		},
+		tags: [
+			"loot"
+		]
+	}]
+}

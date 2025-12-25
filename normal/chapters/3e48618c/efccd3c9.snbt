@@ -1,0 +1,24 @@
+{
+	title: "&8&lПроизводитель электросхем",
+	x: 7.0d,
+	y: -2.5d,
+	text: [
+		"Чтобы сделать &eУлучшенную электросхему &fи выше, потребуется  &8&lПроизводитель электросхем"
+	],
+	dependencies: [
+		"e7faa522"
+	],
+	tasks: [{
+		uid: "f6addd78",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine 1 6"
+		}]
+	}],
+	rewards: [{
+		uid: "dd085488",
+		type: "item",
+		item: "ic2:crafting 1 2",
+		count: 3
+	}]
+}

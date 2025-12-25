@@ -1,0 +1,22 @@
+{
+	x: 4.5d,
+	y: 4.7d,
+	dependencies: [
+		"8e2ee44a"
+	],
+	tasks: [{
+		uid: "f6ebb881",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:graphite_electrode"
+		}],
+		count: 3L,
+		ignore_damage: 1b,
+		ignore_nbt: 2b
+	}],
+	rewards: [{
+		uid: "e14496bd",
+		type: "random",
+		table: 94
+	}]
+}

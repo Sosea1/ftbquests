@@ -1,0 +1,15 @@
+{
+	x: 8.0d,
+	y: -12.5d,
+	shape: "diamond",
+	dependencies: [
+		"dfc4d164"
+	],
+	tasks: [{
+		uid: "c4698508",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine 1 2"
+		}]
+	}]
+}

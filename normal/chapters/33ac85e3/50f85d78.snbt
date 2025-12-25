@@ -1,0 +1,72 @@
+{
+	x: -2.5d,
+	y: -1.0d,
+	description: "{ftbuniversity.crystallizer.subtitle}",
+	text: [
+		"{ftbuniversity.crystallizer.desc}"
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"3e37b324"
+	],
+	tasks: [{
+		uid: "eba7e3d5",
+		type: "item",
+		items: [{
+			item: "advancedrocketry:crystallizer"
+		}]
+	},
+	{
+		uid: "fcbc3ddf",
+		type: "item",
+		title: "{ftbuniversity.plugs}",
+		disable_toast: 1b,
+		items: [{
+			item: "libvulpes:forgepowerinput"
+		},
+		{
+			item: "libvulpes:ic2plug"
+		}]
+	},
+	{
+		uid: "6fcd21cf",
+		type: "item",
+		title: "{ftbuniversity.coils}",
+		disable_toast: 1b,
+		items: [{
+			id: "itemfilters:filter",
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "blockCoil"
+				}
+			}
+		}],
+		count: 2L
+	},
+	{
+		uid: "91d29803",
+		type: "item",
+		disable_toast: 1b,
+		items: [{
+			item: "libvulpes:hatch"
+		}]
+	},
+	{
+		uid: "dbf35fbd",
+		type: "item",
+		disable_toast: 1b,
+		items: [{
+			item: "libvulpes:hatch 1 1"
+		}]
+	},
+	{
+		uid: "c160dea0",
+		type: "item",
+		disable_toast: 1b,
+		items: [{
+			item: "advancedrocketry:iquartzcrucible"
+		}],
+		count: 6L
+	}]
+}

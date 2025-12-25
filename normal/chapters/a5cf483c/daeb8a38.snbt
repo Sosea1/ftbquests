@@ -1,0 +1,20 @@
+{
+	title: "{greedycraft.quest.daeb8a38.title}",
+	x: -3.5d,
+	y: -2.0d,
+	description: "{greedycraft.quest.daeb8a38.desc}",
+	tasks: [{
+		uid: "37392953",
+		type: "item",
+		title: "Anything that matches this ore dictionary: §b<stoneMarble>",
+		items: [{
+			id: "itemfilters:filter",
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "stoneMarble"
+				}
+			}
+		}]
+	}]
+}

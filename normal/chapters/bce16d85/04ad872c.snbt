@@ -1,0 +1,41 @@
+{
+	title: "Каменный век",
+	disable_toast: 1b,
+	x: -3.0d,
+	y: -1.5d,
+	shape: "square",
+	text: [
+		"Первый камень, первые инструменты, сколько воспоминаний..."
+	],
+	dependencies: [
+		"033afa43"
+	],
+	tasks: [{
+		uid: "76611801",
+		type: "item",
+		items: [{
+			id: "itemfilters:filter",
+			tag: {
+				display: {
+					Name: "Any stone"
+				}
+			},
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "stone"
+				}
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "89c4f21c",
+		type: "xp",
+		xp: 10
+	},
+	{
+		uid: "a5ac60be",
+		type: "item",
+		item: "minecraft:stone_pickaxe"
+	}]
+}

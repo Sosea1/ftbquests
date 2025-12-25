@@ -1,0 +1,33 @@
+{
+	title: "Эмм... Что!?",
+	x: 6.5d,
+	y: -9.5d,
+	tasks: [{
+		uid: "6515b6b4",
+		type: "item",
+		items: [{
+			item: "draconicadditions:inert_potato_helm"
+		}]
+	},
+	{
+		uid: "f86f3492",
+		type: "item",
+		items: [{
+			item: "draconicadditions:inert_potato_chest"
+		}]
+	},
+	{
+		uid: "170ec7f1",
+		type: "item",
+		items: [{
+			item: "draconicadditions:inert_potato_legs"
+		}]
+	},
+	{
+		uid: "757af3e2",
+		type: "item",
+		items: [{
+			item: "draconicadditions:inert_potato_boots"
+		}]
+	}]
+}

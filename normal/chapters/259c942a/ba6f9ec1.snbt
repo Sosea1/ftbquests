@@ -1,0 +1,22 @@
+{
+	x: -1.8333333333333335d,
+	y: 6.166666666666667d,
+	text: [
+		"А что если постороить плотину и сделать ГЭС?)"
+	],
+	dependencies: [
+		"84558dfe"
+	],
+	tasks: [{
+		uid: "2e6e0480",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:wooden_device1"
+		}]
+	}],
+	rewards: [{
+		uid: "ed955c78",
+		type: "random",
+		table: 72
+	}]
+}

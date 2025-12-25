@@ -1,0 +1,11 @@
+{
+	x: 25.5d,
+	y: 3.5d,
+	tasks: [{
+		uid: "db988930",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:itempipes_iu 1 1"
+		}]
+	}]
+}

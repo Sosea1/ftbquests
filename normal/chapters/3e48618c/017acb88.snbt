@@ -1,0 +1,15 @@
+{
+	x: 22.5d,
+	y: -14.0d,
+	shape: "diamond",
+	dependencies: [
+		"ebc7c912"
+	],
+	tasks: [{
+		uid: "f6c1ef0b",
+		type: "item",
+		items: [{
+			item: "quantum_generators:qg 1 3"
+		}]
+	}]
+}

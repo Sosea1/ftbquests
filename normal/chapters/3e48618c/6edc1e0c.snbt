@@ -1,0 +1,22 @@
+{
+	x: 10.0d,
+	y: -2.0d,
+	text: [
+		"&bТак то лучше!"
+	],
+	dependencies: [
+		"63c01d8a"
+	],
+	tasks: [{
+		uid: "d8716654",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine3 1 5"
+		}]
+	}],
+	rewards: [{
+		uid: "35ce7f33",
+		type: "item",
+		item: "industrialupgrade:machines 1 1"
+	}]
+}

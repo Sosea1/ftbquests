@@ -1,0 +1,18 @@
+{
+	x: 12.0d,
+	y: -0.5d,
+	shape: "octagon",
+	text: [
+		"Звучит интересно..."
+	],
+	dependencies: [
+		"49234bd8"
+	],
+	tasks: [{
+		uid: "46705176",
+		type: "item",
+		items: [{
+			item: "ic2:te 1 8"
+		}]
+	}]
+}

@@ -1,0 +1,12 @@
+{
+	x: 25.5d,
+	y: -8.0d,
+	shape: "square",
+	tasks: [{
+		uid: "fdacdcb5",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:autoheater"
+		}]
+	}]
+}

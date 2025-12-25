@@ -1,0 +1,30 @@
+{
+	title: "Это карьер?!",
+	x: 2.5d,
+	y: 2.5d,
+	text: [
+		"Вот что нужно было называть атомный разборщик, страшная вещь, способна разрущать миры, зато много ресурсов)"
+	],
+	dependencies: [
+		"1fa12bb7"
+	],
+	tasks: [{
+		uid: "89c48dd3",
+		type: "item",
+		items: [{
+			id: "simplyquarries:simplyquarries",
+			Damage: 3s,
+			tag: {}
+		}]
+	}],
+	rewards: [{
+		uid: "66a0a694",
+		type: "xp",
+		xp: 60
+	},
+	{
+		uid: "bdfda612",
+		type: "item",
+		item: "actuallyadditions:block_giant_chest_medium"
+	}]
+}

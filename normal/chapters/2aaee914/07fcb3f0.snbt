@@ -1,0 +1,17 @@
+{
+	x: 8.0d,
+	y: 2.3d,
+	text: [
+		"{q.mekanism.bio_fuel.desc}"
+	],
+	dependencies: [
+		"702f421e"
+	],
+	tasks: [{
+		uid: "9b270102",
+		type: "item",
+		items: [{
+			item: "mekanism:biofuel"
+		}]
+	}]
+}

@@ -1,0 +1,35 @@
+{
+	x: 21.0d,
+	y: -10.5d,
+	text: [
+		"Чтобы сделать &3Пластиковые пластины &fнужен &bКислород"
+	],
+	dependencies: [
+		"011fc5af"
+	],
+	tasks: [{
+		uid: "9997c98d",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine2 1 15"
+		}]
+	},
+	{
+		uid: "d903affd",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:cathode"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "e20b9e43",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:anode"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

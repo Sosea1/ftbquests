@@ -1,0 +1,19 @@
+{
+	x: 12.5d,
+	y: 8.0d,
+	dependencies: [
+		"9f5095d2"
+	],
+	tasks: [{
+		uid: "e74a25d9",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:water_rotor_carbon",
+			tag: {
+				advDmg: 0
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

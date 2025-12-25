@@ -1,0 +1,19 @@
+{
+	x: 5.5d,
+	y: -6.5d,
+	text: [
+		"40m хранилище, не плохо!"
+	],
+	dependencies: [
+		"0fec16a6"
+	],
+	tasks: [{
+		uid: "4f1e508d",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:wiring_storage",
+			Damage: 4s,
+			tag: {}
+		}]
+	}]
+}

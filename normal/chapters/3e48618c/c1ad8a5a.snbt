@@ -1,0 +1,14 @@
+{
+	x: 16.5d,
+	y: -0.5d,
+	dependencies: [
+		"a7e341eb"
+	],
+	tasks: [{
+		uid: "3be10323",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:machines 1 2"
+		}]
+	}]
+}

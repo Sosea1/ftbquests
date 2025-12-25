@@ -1,0 +1,36 @@
+{
+	title: "Магазин зачарований",
+	x: 3.0d,
+	y: -5.0d,
+	text: [
+		"Зачарователь в EnderIO какой же он удобный, но данный мод славится не только этим, может стоит попробовать создавть броню края..."
+	],
+	dependencies: [
+		"1fa12bb7"
+	],
+	tasks: [{
+		uid: "0c64fd3f",
+		type: "item",
+		items: [{
+			item: "enderio:block_enchanter"
+		}]
+	}],
+	rewards: [{
+		uid: "e29b1da9",
+		type: "xp",
+		xp: 60
+	},
+	{
+		uid: "113b5c87",
+		type: "item",
+		item: {
+			id: "minecraft:enchanted_book",
+			tag: {
+				StoredEnchantments: [{
+					lvl: 2s,
+					id: 49
+				}]
+			}
+		}
+	}]
+}

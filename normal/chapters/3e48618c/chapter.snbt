@@ -1,0 +1,7 @@
+{
+	title: "&b&lIndustrial Upgrade! (tier 2)",
+	icon: "industrialupgrade:machines 1 12",
+	always_invisible: 0b,
+	group: 1751910154,
+	default_quest_shape: ""
+}

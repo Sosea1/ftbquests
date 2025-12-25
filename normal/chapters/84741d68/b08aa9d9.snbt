@@ -1,0 +1,19 @@
+{
+	x: 6.5d,
+	y: -2.0d,
+	text: [
+		"Вспахать чанк за пару кликов, легко!"
+	],
+	dependencies: [
+		"811e505c"
+	],
+	tasks: [{
+		uid: "cced25be",
+		type: "item",
+		items: [{
+			item: "avaritia:infinity_hoe"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

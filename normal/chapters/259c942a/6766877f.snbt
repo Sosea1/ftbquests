@@ -1,0 +1,27 @@
+{
+	title: "Чертежы",
+	x: -0.16666666666666663d,
+	y: 4.833333333333333d,
+	text: [
+		"Настоящие инженеры не действуют на обум, сначала нужно все просчитать и описать на чертеже"
+	],
+	dependencies: [
+		"ec158bbd"
+	],
+	tasks: [{
+		uid: "3374b420",
+		type: "item",
+		items: [{
+			id: "immersiveengineering:blueprint",
+			tag: {
+				blueprint: "components"
+			}
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "7515d8a2",
+		type: "random",
+		table: 72
+	}]
+}

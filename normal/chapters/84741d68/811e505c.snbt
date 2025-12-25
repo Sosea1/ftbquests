@@ -1,0 +1,17 @@
+{
+	x: 1.0d,
+	y: -2.5d,
+	text: [
+		"Все ближе к бесконечным инструментам и броне. Бесконечность это мощь"
+	],
+	dependencies: [
+		"3263d2fa"
+	],
+	tasks: [{
+		uid: "a273fd55",
+		type: "item",
+		items: [{
+			item: "avaritia:resource 1 6"
+		}]
+	}]
+}

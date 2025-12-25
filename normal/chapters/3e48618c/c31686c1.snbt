@@ -1,0 +1,47 @@
+{
+	title: "Начало положено!",
+	x: 2.5d,
+	y: 1.5d,
+	shape: "square",
+	text: [
+		"Основные инструменты",
+		""
+	],
+	tasks: [{
+		uid: "30d268a9",
+		type: "item",
+		items: [{
+			item: "ic2:forge_hammer"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "067bd608",
+		type: "item",
+		items: [{
+			item: "ic2:cutter"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "d83be883",
+		type: "item",
+		items: [{
+			item: "ic2:treetap"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "3806ef94",
+		type: "xp",
+		xp: 10
+	},
+	{
+		uid: "09df809d",
+		type: "item",
+		item: "minecraft:hopper"
+	}]
+}

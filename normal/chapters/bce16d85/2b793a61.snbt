@@ -1,0 +1,29 @@
+{
+	title: "Первое испытание пройдено!",
+	x: 8.0d,
+	y: -4.0d,
+	text: [
+		"С этого момента можно тебя поздравить, теперь ты готов продолжить свое разитие в сборке и достич всего, даже бесконечности."
+	],
+	dependencies: [
+		"3fb7aca9"
+	],
+	tasks: [{
+		uid: "2b0a9eb7",
+		type: "item",
+		items: [{
+			id: "itemfilters:filter",
+			tag: {
+				display: {
+					Name: "Any bed"
+				}
+			},
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "bed"
+				}
+			}
+		}]
+	}]
+}

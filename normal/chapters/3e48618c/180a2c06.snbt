@@ -1,0 +1,16 @@
+{
+	x: 5.5d,
+	y: -11.5d,
+	dependencies: [
+		"d6db568a"
+	],
+	tasks: [{
+		uid: "56686a4f",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:wiring_storage",
+			Damage: 8s,
+			tag: {}
+		}]
+	}]
+}

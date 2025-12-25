@@ -1,0 +1,31 @@
+{
+	x: 1.5d,
+	y: 8.5d,
+	dependencies: [
+		"20e504e1"
+	],
+	tasks: [{
+		uid: "d56d7871",
+		type: "item",
+		items: [{
+			item: "actuallyadditions:item_crystal_empowered 1 5"
+		},
+		{
+			item: "actuallyadditions:block_crystal_empowered 1 5"
+		}]
+	}],
+	rewards: [{
+		uid: "1a6c4305",
+		type: "custom",
+		title: "{e2ee.quest.common}",
+		icon: {
+			id: "ftbquests:lootcrate",
+			tag: {
+				type: "common"
+			}
+		},
+		tags: [
+			"loot"
+		]
+	}]
+}

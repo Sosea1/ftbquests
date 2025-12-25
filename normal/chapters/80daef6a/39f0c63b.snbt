@@ -1,0 +1,11 @@
+{
+	x: -3.5d,
+	y: 0.0d,
+	tasks: [{
+		uid: "d1915b4c",
+		type: "item",
+		items: [{
+			item: "elevatorid:elevator_white"
+		}]
+	}]
+}

@@ -1,0 +1,16 @@
+{
+	title: "&2Энергия из ветра!",
+	x: 12.0d,
+	y: 2.5d,
+	shape: "octagon",
+	dependencies: [
+		"49234bd8"
+	],
+	tasks: [{
+		uid: "e72ef8c3",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine3 1 28"
+		}]
+	}]
+}

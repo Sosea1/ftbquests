@@ -1,0 +1,25 @@
+{
+	title: "Пропитай доски",
+	x: -1.8333333333333335d,
+	y: 2.166666666666667d,
+	shape: "hexagon",
+	text: [
+		"Пропитанные доски один из важнейших ингридиентов крафта в моде."
+	],
+	dependencies: [
+		"bf09a7ad"
+	],
+	size: 1.25d,
+	tasks: [{
+		uid: "673e5978",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:treated_wood 8"
+		}]
+	}],
+	rewards: [{
+		uid: "ef147829",
+		type: "random",
+		table: 72
+	}]
+}

@@ -1,0 +1,17 @@
+{
+	x: 0.0d,
+	y: -1.5d,
+	text: [
+		"Серия модов Integrated, это мощный инструмент для создания любой степени автоматизации, гибкая система труб, терминалов, датчиков и экранов, делает мод отличным выбором для сборок."
+	],
+	tasks: [{
+		uid: "870c798b",
+		type: "checkmark",
+		title: "Еще одна ME система ?)"
+	}],
+	rewards: [{
+		uid: "a790576e",
+		type: "item",
+		item: "integrateddynamics:on_the_dynamics_of_integration"
+	}]
+}

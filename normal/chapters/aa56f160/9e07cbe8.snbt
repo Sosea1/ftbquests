@@ -1,0 +1,383 @@
+{
+	title: "{ftbuniversity.eioupgrades.title}",
+	icon: "enderio:item_dark_steel_upgrade",
+	x: -0.5d,
+	y: 8.0d,
+	description: "{ftbuniversity.eioupgrades.subtitle}",
+	text: [
+		"{ftbuniversity.eioupgrades.desc1}",
+		"",
+		"{ftbuniversity.eioupgrades.desc2}",
+		"",
+		"{ftbuniversity.eioupgrades.desc3}",
+		"",
+		"{ftbuniversity.eioupgrades.desc4}",
+		"",
+		"{ftbuniversity.eioupgrades.desc5}"
+	],
+	hide_dependency_lines: 1b,
+	min_required_dependencies: 1,
+	dependencies: [
+		"af8a21f2",
+		"3d9c426d",
+		"8b54fc96",
+		"08ffec7b",
+		"2626745b",
+		"9aed8ed2"
+	],
+	min_width: 250,
+	tasks: [{
+		uid: "c0e1a51c",
+		type: "item",
+		title: "{ftbuniversity.eioupgrades.task1}",
+		items: [{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:energyupgrade"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:energyupgrade1"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:energyupgrade2"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:energyupgrade3"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:energyupgrade4"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:anvil"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:anvil1"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:anvil2"
+			}
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "8ab97ee9",
+		type: "item",
+		title: "{ftbuniversity.eioupgrades.task2}",
+		items: [{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderiointegrationforestry:apiarist_armor_head"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderiointegrationforestry:apiarist_armor_chest"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderiointegrationforestry:apiarist_armor_legs"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderiointegrationforestry:apiarist_armor_feet"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:gogglesofrevealing"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:thaumaturge_robes_chest"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:thaumaturge_robes_legs"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:thaumaturge_robes_feet"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:elytra"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:glide"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:inv"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:inv1"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:inv2"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:jumpboost1"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:jumpboost2"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:jumpboost3"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:speedboost1"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:speedboost2"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:speedboost3"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderiointegrationforestry:naturalist_eye"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:nightvision"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:padding"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderiomachines:solar"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderiomachines:solar1"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderiomachines:solar2"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderiomachines:solar3"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:sounddetector"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:step_assist"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:swim"
+			}
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "b542968f",
+		type: "item",
+		title: "{ftbuniversity.eioupgrades.task3}",
+		items: [{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:direct"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:hoe"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:spoon"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:tnt"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:tnt1"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:tnt2"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:tnt3"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:tnt4"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:carpet"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:depth"
+			}
+		},
+		{
+			id: "enderio:item_dark_steel_upgrade",
+			Damage: 1s,
+			tag: {
+				"enderio:dsu": "enderio:travel"
+			}
+		}],
+		ignore_nbt: 1b
+	}]
+}

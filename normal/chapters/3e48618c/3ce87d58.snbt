@@ -1,0 +1,16 @@
+{
+	title: "&bНу а куда же без него?",
+	x: 9.0d,
+	y: -6.5d,
+	shape: "hexagon",
+	dependencies: [
+		"51cab6f4"
+	],
+	tasks: [{
+		uid: "cdf4fd80",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:molecular"
+		}]
+	}]
+}

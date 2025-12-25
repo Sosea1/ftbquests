@@ -1,0 +1,28 @@
+{
+	x: 0.0d,
+	y: 4.5d,
+	dependencies: [
+		"03dbe4fb"
+	],
+	tasks: [{
+		uid: "df1afc5f",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:itemcoolupgrade"
+		}]
+	},
+	{
+		uid: "efeff935",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:itemcoolupgrade 1 1"
+		}]
+	},
+	{
+		uid: "e2fa27f0",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:itemcoolupgrade 1 2"
+		}]
+	}]
+}

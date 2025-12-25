@@ -1,0 +1,42 @@
+{
+	x: 0.0d,
+	y: 7.5d,
+	dependencies: [
+		"03dbe4fb"
+	],
+	tasks: [{
+		uid: "8679ca5e",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:coolpipes_iu_item"
+		}]
+	},
+	{
+		uid: "22b430a6",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:coolpipes_iu_item 1 1"
+		}]
+	},
+	{
+		uid: "b6e9a9a8",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:coolpipes_iu_item 1 2"
+		}]
+	},
+	{
+		uid: "3418a606",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:coolpipes_iu_item 1 3"
+		}]
+	},
+	{
+		uid: "fd5ee6be",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:coolpipes_iu_item 1 4"
+		}]
+	}]
+}

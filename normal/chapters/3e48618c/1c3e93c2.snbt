@@ -1,0 +1,17 @@
+{
+	x: 14.0d,
+	y: 1.5d,
+	text: [
+		"Позволяет наложить на ротор &aмодуль"
+	],
+	dependencies: [
+		"2762a315"
+	],
+	tasks: [{
+		uid: "6751107d",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine3 1 18"
+		}]
+	}]
+}

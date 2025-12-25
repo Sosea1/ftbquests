@@ -1,0 +1,35 @@
+{
+	title: "Сканер!?",
+	x: -0.5d,
+	y: -5.0d,
+	text: [
+		"Ооо даа! Сканер позволяет искать руды, мобов, и многое другое. Для работы сканера необходим модуль. Сканер поможет быстрее находить нужные ресурсы. Чтобы его скрафтить придется постараться, но это того стоит ;)"
+	],
+	dependencies: [
+		"033afa43"
+	],
+	tasks: [{
+		uid: "b52066ff",
+		type: "item",
+		items: [{
+			item: "scannable:scanner"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "bbded560",
+		type: "xp",
+		xp: 5
+	},
+	{
+		uid: "2c228675",
+		type: "item",
+		item: {
+			id: "minecraft:diamond",
+			ForgeCaps: {
+				"treasure2:pouchable": {}
+			}
+		}
+	}]
+}

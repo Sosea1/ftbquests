@@ -1,0 +1,12 @@
+{
+	x: -7.0d,
+	y: 6.5d,
+	shape: "diamond",
+	tasks: [{
+		uid: "b1858e1a",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:blockpreciousore"
+		}]
+	}]
+}

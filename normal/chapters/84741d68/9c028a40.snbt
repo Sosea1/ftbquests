@@ -1,0 +1,20 @@
+{
+	title: "Супер меч 2000",
+	x: 6.5d,
+	y: -7.0d,
+	text: [
+		"Мечь острота которого находится на запредельном уровне. Убить боса с 1 удара - ЛЕГКО"
+	],
+	dependencies: [
+		"811e505c"
+	],
+	tasks: [{
+		uid: "1a43c8b9",
+		type: "item",
+		items: [{
+			item: "avaritia:infinity_sword"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

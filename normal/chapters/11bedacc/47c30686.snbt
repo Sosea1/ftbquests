@@ -1,0 +1,37 @@
+{
+	title: "Where did the hives go?",
+	x: -5.5d,
+	y: -12.0d,
+	shape: "hexagon",
+	text: [
+		"Sometimes you travel for hours on end and can't seem to find the hive you want, well this should ease up on that issue some. ",
+		"Here are most of the common Hives that a good majority of bee species derive from, with this you should be able to get a decent bit of breeeding done. ",
+		"Bee Happy!"
+	],
+	can_repeat: 1b,
+	dependencies: [
+		"115d64e3"
+	],
+	tasks: [{
+		uid: "4909807d",
+		type: "item",
+		items: [{
+			id: "itemfilters:filter",
+			tag: {
+				display: {
+					Name: "Any beeComb"
+				}
+			},
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "beeComb"
+				}
+			}
+		}],
+		count: 64L,
+		consume_items: 1b,
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

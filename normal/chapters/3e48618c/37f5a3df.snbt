@@ -1,0 +1,19 @@
+{
+	x: 5.5d,
+	y: -4.5d,
+	text: [
+		"Не плохо..."
+	],
+	dependencies: [
+		"f28d690a"
+	],
+	tasks: [{
+		uid: "06909442",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:wiring_storage",
+			Damage: 5s,
+			tag: {}
+		}]
+	}]
+}

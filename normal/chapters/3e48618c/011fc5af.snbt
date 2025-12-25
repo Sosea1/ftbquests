@@ -1,0 +1,18 @@
+{
+	title: "Делаем пластик",
+	x: 20.0d,
+	y: -9.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"bf433fb0"
+	],
+	tasks: [{
+		uid: "6f7a2e27",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine2 1 11"
+		}]
+	}]
+}

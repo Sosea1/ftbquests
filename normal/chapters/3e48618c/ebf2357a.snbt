@@ -1,0 +1,19 @@
+{
+	x: 13.5d,
+	y: 9.0d,
+	dependencies: [
+		"f4ae3f4b"
+	],
+	tasks: [{
+		uid: "bee66a04",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:water_compressiridium",
+			tag: {
+				advDmg: 0
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

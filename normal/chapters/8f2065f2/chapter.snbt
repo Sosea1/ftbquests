@@ -1,0 +1,7 @@
+{
+	title: "Хранение",
+	icon: "ironchest:iron_chest 1 5",
+	always_invisible: 0b,
+	group: 0,
+	default_quest_shape: ""
+}

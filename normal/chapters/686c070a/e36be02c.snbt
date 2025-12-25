@@ -1,0 +1,28 @@
+{
+	title: "Я у мамы агроном!",
+	x: 4.5d,
+	y: -5.5d,
+	text: [
+		"Сельское хозяйство важная часть игры, особенно если можно выращивать руды, хых. Удобный способ вырастить много и быстро автоматизированная теплица."
+	],
+	dependencies: [
+		"1fa12bb7"
+	],
+	tasks: [{
+		uid: "5869b9c6",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_device1 1 13"
+		}]
+	}],
+	rewards: [{
+		uid: "62c1c9ac",
+		type: "xp",
+		xp: 60
+	},
+	{
+		uid: "b6bef66c",
+		type: "item",
+		item: "mysticalagriculture:dirt_seeds"
+	}]
+}

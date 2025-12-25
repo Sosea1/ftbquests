@@ -1,0 +1,33 @@
+{
+	title: "Лучше чем алмазы?",
+	x: 12.0d,
+	y: 4.0d,
+	text: [
+		"Незерит теперь и на 1.12.2, встретимся в аду"
+	],
+	dependencies: [
+		"1fa12bb7"
+	],
+	tasks: [{
+		uid: "818199e8",
+		type: "item",
+		items: [{
+			item: "futuremc:netherite_ingot"
+		}]
+	}],
+	rewards: [{
+		uid: "4ea75253",
+		type: "xp",
+		xp: 60
+	},
+	{
+		uid: "cf731525",
+		type: "item",
+		item: {
+			id: "minecraft:diamond",
+			ForgeCaps: {
+				"treasure2:pouchable": {}
+			}
+		}
+	}]
+}

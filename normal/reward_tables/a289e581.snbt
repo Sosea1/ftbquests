@@ -1,0 +1,33 @@
+{
+	title: "{ftbuniversity.purecrystals.task1}",
+	loot_size: 1,
+	rewards: [{
+		item: {
+			id: "appliedenergistics2:crystal_seed",
+			Damage: 600s,
+			tag: {
+				progress: 1000
+			}
+		},
+		count: 32
+	},
+	{
+		item: {
+			id: "appliedenergistics2:crystal_seed",
+			tag: {
+				progress: 400
+			}
+		},
+		count: 24
+	},
+	{
+		item: {
+			id: "appliedenergistics2:crystal_seed",
+			Damage: 1200s,
+			tag: {
+				progress: 1600
+			}
+		},
+		count: 16
+	}]
+}

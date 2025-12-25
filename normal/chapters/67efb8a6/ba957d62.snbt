@@ -1,0 +1,19 @@
+{
+	x: 16.5d,
+	y: -7.5d,
+	tasks: [{
+		uid: "e3f0e690",
+		type: "item",
+		items: [{
+			id: "draconicadditions:chaotic_staff_of_power",
+			ForgeCaps: {
+				Parent: {
+					Items: [],
+					Size: 36
+				}
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

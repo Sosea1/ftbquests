@@ -1,0 +1,33 @@
+{
+	title: "Вот это я понимаю солнечная батарея",
+	x: 9.75d,
+	y: 2.0d,
+	text: [
+		"Для таких буров нужна соответствующая солнечная батарея"
+	],
+	dependencies: [
+		"b2bc3ad7"
+	],
+	tasks: [{
+		uid: "a8c7b049",
+		type: "item",
+		items: [{
+			item: "environmentaltech:solar_cont_1"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "f13a8522",
+		type: "custom",
+		title: "{e2ee.quest.rare}",
+		icon: {
+			id: "ftbquests:lootcrate",
+			tag: {
+				type: "rare"
+			}
+		},
+		tags: [
+			"loot"
+		]
+	}]
+}

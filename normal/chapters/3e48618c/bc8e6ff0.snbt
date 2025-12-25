@@ -1,0 +1,17 @@
+{
+	x: -2.5d,
+	y: 0.5d,
+	text: [
+		"Перерабатывает латекс 1к3!"
+	],
+	dependencies: [
+		"fa89d9ce"
+	],
+	tasks: [{
+		uid: "fff85ded",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:simplemachine 1 3"
+		}]
+	}]
+}

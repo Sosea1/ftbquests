@@ -1,0 +1,16 @@
+{
+	x: -22.0d,
+	y: -11.5d,
+	tasks: [{
+		uid: "66493ecf",
+		type: "item",
+		items: [{
+			id: "thermalexpansion:tank",
+			tag: {
+				RSControl: 0b,
+				Level: 0b
+			}
+		}],
+		ignore_nbt: 1b
+	}]
+}

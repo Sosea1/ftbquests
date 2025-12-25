@@ -1,0 +1,19 @@
+{
+	title: "Классика сумок",
+	x: -10.0d,
+	y: -11.5d,
+	text: [
+		"Отличные сумки с кучей функций могут быть зачарованы для увеличения хранилища"
+	],
+	tasks: [{
+		uid: "374c8538",
+		type: "item",
+		items: [{
+			id: "thermalexpansion:satchel",
+			tag: {
+				Accessible: 1b
+			}
+		}],
+		ignore_nbt: 1b
+	}]
+}

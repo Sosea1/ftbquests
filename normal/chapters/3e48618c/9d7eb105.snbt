@@ -1,0 +1,32 @@
+{
+	x: 2.0d,
+	y: -12.0d,
+	tasks: [{
+		uid: "b0d46c63",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:radiationresources"
+		}]
+	},
+	{
+		uid: "949f86c6",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:radiationresources 1 1"
+		}]
+	},
+	{
+		uid: "afd1f476",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:radiationresources 1 2"
+		}]
+	},
+	{
+		uid: "b6aeabbe",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:toriy"
+		}]
+	}]
+}

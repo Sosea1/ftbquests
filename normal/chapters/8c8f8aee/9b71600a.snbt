@@ -1,0 +1,32 @@
+{
+	x: -3.833333333333333d,
+	y: 3.5d,
+	text: [
+		"Вырабатывает масло из канолы. Масло полезные ресурс который можно использовать в масляном генераторе.",
+		"Зеленая энергетика! Ну почти"
+	],
+	dependencies: [
+		"98b00c72"
+	],
+	tasks: [{
+		uid: "87a27352",
+		type: "item",
+		items: [{
+			item: "actuallyadditions:block_canola_press"
+		}]
+	}],
+	rewards: [{
+		uid: "3a730580",
+		type: "custom",
+		title: "{e2ee.quest.common}",
+		icon: {
+			id: "ftbquests:lootcrate",
+			tag: {
+				type: "common"
+			}
+		},
+		tags: [
+			"loot"
+		]
+	}]
+}

@@ -1,0 +1,10 @@
+{
+	title: "Electroblobs Wizardy",
+	icon: {
+		id: "ebwizardry:sage_hat_fire",
+		tag: {}
+	},
+	always_invisible: 0b,
+	group: -1476767799,
+	default_quest_shape: ""
+}

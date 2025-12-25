@@ -1,0 +1,34 @@
+{
+	title: "Снова бур, а нет же дрель!",
+	x: 9.0d,
+	y: -6.0d,
+	text: [
+		"AA интересный мод который добавляет множество новых предметов и механизмов, стоит изучить "
+	],
+	dependencies: [
+		"1fa12bb7"
+	],
+	tasks: [{
+		uid: "83d2602f",
+		type: "item",
+		items: [{
+			id: "actuallyadditions:item_drill",
+			Damage: 3s,
+			tag: {
+				Energy: 0
+			}
+		}],
+		consume_items: 0b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "9598455b",
+		type: "xp",
+		xp: 60
+	},
+	{
+		uid: "b2bb14ef",
+		type: "item",
+		item: "actuallyadditions:block_farmer"
+	}]
+}

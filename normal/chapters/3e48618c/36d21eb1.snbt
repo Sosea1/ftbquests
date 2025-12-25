@@ -1,0 +1,18 @@
+{
+	x: 5.5d,
+	y: -7.5d,
+	text: [
+		"&aНадо больше!"
+	],
+	dependencies: [
+		"b354ed3e"
+	],
+	tasks: [{
+		uid: "1fc61c25",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:wiring_storage",
+			tag: {}
+		}]
+	}]
+}

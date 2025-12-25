@@ -1,0 +1,22 @@
+{
+	x: -0.16666666666666663d,
+	y: 2.166666666666667d,
+	text: [
+		"У каждого уважающего себя инженера должен быть такой верстак."
+	],
+	dependencies: [
+		"3e86795a"
+	],
+	tasks: [{
+		uid: "ccf1a752",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:wooden_device0 1 2"
+		}]
+	}],
+	rewards: [{
+		uid: "c9bf2750",
+		type: "random",
+		table: 72
+	}]
+}

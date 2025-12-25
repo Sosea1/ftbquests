@@ -1,0 +1,15 @@
+{
+	title: "Хранилище жидкостей",
+	x: -20.5d,
+	y: -11.5d,
+	shape: "gear",
+	tasks: [{
+		uid: "951af571",
+		type: "item",
+		items: [{
+			id: "thermalexpansion:reservoir",
+			tag: {}
+		}],
+		ignore_nbt: 1b
+	}]
+}

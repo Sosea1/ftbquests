@@ -1,0 +1,16 @@
+{
+	title: "&eПровод бесконечности!",
+	x: 16.0d,
+	y: 6.5d,
+	shape: "diamond",
+	dependencies: [
+		"ceac4324"
+	],
+	tasks: [{
+		uid: "d15f9c3d",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:cable_iu_item 1 10"
+		}]
+	}]
+}

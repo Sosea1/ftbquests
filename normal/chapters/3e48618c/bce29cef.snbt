@@ -1,0 +1,24 @@
+{
+	x: 0.0d,
+	y: 1.0d,
+	dependencies: [
+		"c31686c1"
+	],
+	tasks: [{
+		uid: "3156e895",
+		type: "item",
+		items: [{
+			id: "ic2:cable",
+			tag: {
+				type: 0b,
+				insulation: 0b
+			}
+		}],
+		count: 16L
+	}],
+	rewards: [{
+		uid: "908f0d88",
+		type: "xp",
+		xp: 10
+	}]
+}

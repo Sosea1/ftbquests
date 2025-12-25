@@ -1,0 +1,12 @@
+{
+	title: "Красиво и индустриально",
+	x: -13.0d,
+	y: -2.0d,
+	tasks: [{
+		uid: "cf682820",
+		type: "item",
+		items: [{
+			item: "engineersdecor:labeled_crate"
+		}]
+	}]
+}

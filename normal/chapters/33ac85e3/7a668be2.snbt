@@ -1,0 +1,56 @@
+{
+	x: 2.0d,
+	y: -6.75d,
+	shape: "circle",
+	description: "{ftbuniversity.arbioscan.subtitle}",
+	text: [
+		"{ftbuniversity.arbioscan.desc1}",
+		"",
+		"{ftbuniversity.arbioscan.desc2}"
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"7adea7b7"
+	],
+	size: 0.5d,
+	optional: 1b,
+	tasks: [{
+		uid: "2386d8e8",
+		type: "item",
+		items: [{
+			item: "advancedrocketry:biomescanner"
+		}]
+	},
+	{
+		uid: "efd7dc5b",
+		type: "item",
+		disable_toast: 1b,
+		items: [{
+			item: "minecraft:iron_block"
+		}],
+		count: 21L
+	},
+	{
+		uid: "210ff412",
+		type: "item",
+		disable_toast: 1b,
+		items: [{
+			item: "minecraft:redstone_block"
+		}]
+	},
+	{
+		uid: "b39bf574",
+		type: "item",
+		title: "{ftbuniversity.motors}",
+		disable_toast: 1b,
+		items: [{
+			id: "itemfilters:filter",
+			ForgeCaps: {
+				Parent: {
+					id: "ore",
+					data: "blockMotor"
+				}
+			}
+		}]
+	}]
+}

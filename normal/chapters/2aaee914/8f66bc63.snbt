@@ -1,0 +1,14 @@
+{
+	x: 13.5d,
+	y: 8.0d,
+	tasks: [{
+		uid: "81cf7983",
+		type: "item",
+		items: [{
+			id: "mekanism:mekasuit_boots",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

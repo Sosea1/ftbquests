@@ -1,0 +1,17 @@
+{
+	x: -3.5d,
+	y: -13.0d,
+	text: [
+		"Она нам понадобится"
+	],
+	dependencies: [
+		"8a80063c"
+	],
+	tasks: [{
+		uid: "4227b8c9",
+		type: "item",
+		items: [{
+			item: "ic2:te 1 52"
+		}]
+	}]
+}

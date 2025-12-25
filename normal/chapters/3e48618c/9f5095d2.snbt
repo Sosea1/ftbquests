@@ -1,0 +1,19 @@
+{
+	x: 12.5d,
+	y: 7.0d,
+	dependencies: [
+		"6fc0e400"
+	],
+	tasks: [{
+		uid: "b0e75f74",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:water_rotor_steel",
+			tag: {
+				advDmg: 0
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

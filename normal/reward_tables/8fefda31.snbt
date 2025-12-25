@@ -1,0 +1,23 @@
+{
+	title: "Испытай удачу",
+	loot_size: 1,
+	rewards: [{
+		item: "thermalfoundation:material 1 320",
+		count: 4
+	},
+	{
+		item: "thermalfoundation:material 1 355",
+		count: 4
+	},
+	{
+		item: "thermalfoundation:material 1 32",
+		count: 4
+	},
+	{
+		item: "thermalfoundation:material 1 321",
+		count: 4
+	},
+	{
+		item: "actuallyadditions:block_item_viewer_hopping"
+	}]
+}

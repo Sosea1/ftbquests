@@ -1,0 +1,25 @@
+{
+	title: "&8Схемка",
+	x: 6.5d,
+	y: 0.0d,
+	shape: "gear",
+	dependencies: [
+		"84cc1c8d",
+		"e62a228b",
+		"49e917d3",
+		"4555dc0e"
+	],
+	tasks: [{
+		uid: "cfe99bd3",
+		type: "item",
+		items: [{
+			item: "ic2:crafting 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "38098d30",
+		type: "item",
+		item: "thermalfoundation:material 1 128",
+		count: 4
+	}]
+}

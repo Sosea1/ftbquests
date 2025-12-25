@@ -1,0 +1,17 @@
+{
+	x: -2.0d,
+	y: 0.5d,
+	text: [
+		"Пусть название не обманет, это по настоящему огромный ящик, на первых порах будет заменять множество сундуков"
+	],
+	dependencies: [
+		"dae9f45f"
+	],
+	tasks: [{
+		uid: "e05ed69c",
+		type: "item",
+		items: [{
+			item: "actuallyadditions:block_giant_chest"
+		}]
+	}]
+}

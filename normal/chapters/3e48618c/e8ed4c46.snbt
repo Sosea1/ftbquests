@@ -1,0 +1,13 @@
+{
+	title: "&l&aМодули для брони",
+	x: 28.0d,
+	y: -6.5d,
+	shape: "diamond",
+	tasks: [{
+		uid: "b9e7bd51",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:upgrademodules 1 38"
+		}]
+	}]
+}

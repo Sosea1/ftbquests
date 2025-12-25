@@ -1,0 +1,15 @@
+{
+	title: "Ура! Первые алмазы!",
+	x: -9.5d,
+	y: -1.5d,
+	dependencies: [
+		"73e29a9a"
+	],
+	tasks: [{
+		uid: "220e4d7d",
+		type: "item",
+		items: [{
+			item: "minecraft:diamond"
+		}]
+	}]
+}

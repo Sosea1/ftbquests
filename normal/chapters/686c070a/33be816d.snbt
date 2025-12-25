@@ -1,0 +1,28 @@
+{
+	title: "Бездна, потому, что без дна",
+	x: 7.5d,
+	y: 5.5d,
+	text: [
+		"Сколько же всего может поместиться в такой резервуар, заполняй его полностью, но главное аккуратно"
+	],
+	dependencies: [
+		"1fa12bb7"
+	],
+	tasks: [{
+		uid: "7b661d9a",
+		type: "item",
+		items: [{
+			item: "extrautils2:drum 1 3"
+		}]
+	}],
+	rewards: [{
+		uid: "afc80394",
+		type: "xp",
+		xp: 60
+	},
+	{
+		uid: "b8fec1e2",
+		type: "item",
+		item: "extrautils2:klein"
+	}]
+}

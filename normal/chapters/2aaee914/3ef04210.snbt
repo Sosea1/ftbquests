@@ -1,0 +1,14 @@
+{
+	x: 6.8d,
+	y: 2.3d,
+	dependencies: [
+		"9eb5e63d"
+	],
+	tasks: [{
+		uid: "2765905c",
+		type: "item",
+		items: [{
+			item: "mekanism:ingot"
+		}]
+	}]
+}

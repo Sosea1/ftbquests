@@ -1,0 +1,81 @@
+{
+	x: -5.0d,
+	y: -9.5d,
+	shape: "pentagon",
+	tasks: [{
+		uid: "19bb3058",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:itemnanosaber1",
+			Damage: 27s,
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "375611bb",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:quantumpickaxe",
+			Damage: 27s,
+			tag: {
+				ID_Item: 2147483647
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "dd89afbf",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:quantumaxe",
+			Damage: 27s,
+			tag: {
+				ID_Item: 2147483647
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "40923bda",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:quantumshovel",
+			Damage: 27s,
+			tag: {
+				ID_Item: 2147483647
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "2f798f67",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:quantum_bow",
+			Damage: 27s,
+			tag: {
+				ID_Item: 2147483647
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "9827f591",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:quantumdrill",
+			Damage: 27s,
+			tag: {
+				ID_Item: 2147483647
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

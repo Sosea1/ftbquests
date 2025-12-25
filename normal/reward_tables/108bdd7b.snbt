@@ -1,0 +1,24 @@
+{
+	title: "Награды IE light",
+	icon: {
+		id: "ftbquests:lootcrate",
+		tag: {
+			type: "ftbuniversity_neato_rewards"
+		}
+	},
+	loot_size: 1,
+	rewards: [{
+		item: "minecraft:iron_ingot"
+	},
+	{
+		item: "minecraft:coal"
+	},
+	{
+		item: "immersiveengineering:treated_wood"
+	},
+	{
+		xp: 10,
+		type: "xp",
+		weight: 4
+	}]
+}

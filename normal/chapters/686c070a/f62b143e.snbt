@@ -1,0 +1,40 @@
+{
+	title: "Вперед в шахту",
+	x: 3.0d,
+	y: 4.0d,
+	text: [
+		"Одна из самых быстрых кирок на этом сервере, используй и кайфуй"
+	],
+	dependencies: [
+		"1fa12bb7"
+	],
+	tasks: [{
+		uid: "e529a146",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:ultddrill",
+			Damage: 27s,
+			tag: {
+				ID_Item: 2147483647
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "970cf72d",
+		type: "xp",
+		xp: 60
+	},
+	{
+		uid: "36a0dfb8",
+		type: "item",
+		item: {
+			id: "thermalexpansion:satchel",
+			Damage: 3s,
+			tag: {
+				Accessible: 1b
+			}
+		}
+	}]
+}

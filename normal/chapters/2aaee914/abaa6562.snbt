@@ -1,0 +1,11 @@
+{
+	x: 9.0d,
+	y: -1.5d,
+	tasks: [{
+		uid: "862c0315",
+		type: "item",
+		items: [{
+			item: "mekanismmultiblockmachine:multiblockmachine 1 2"
+		}]
+	}]
+}

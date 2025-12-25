@@ -1,0 +1,19 @@
+{
+	x: 10.5d,
+	y: -6.0d,
+	text: [
+		"Вмещяет в себе 36 производителя Солнечной энергии"
+	],
+	dependencies: [
+		"eb2a9172",
+		"3be1b4e8",
+		"608216fb"
+	],
+	tasks: [{
+		uid: "80ab63c7",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine3 1 12"
+		}]
+	}]
+}

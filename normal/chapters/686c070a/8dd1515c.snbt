@@ -1,0 +1,38 @@
+{
+	title: "Бесконечность не предел",
+	x: 1.5d,
+	y: -0.5d,
+	text: [
+		"Бесконечный бур, бемконечно мощный, и бесконечно потребляющий энергию "
+	],
+	dependencies: [
+		"1fa12bb7"
+	],
+	tasks: [{
+		uid: "b22717a6",
+		type: "item",
+		items: [{
+			id: "industrialforegoing:infinity_drill",
+			tag: {
+				Energy: 0L,
+				Fluid: {
+					FluidName: "biofuel",
+					Amount: 0
+				},
+				Special: 0b,
+				Selected: "POOR"
+			}
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "62c1d0bc",
+		type: "xp",
+		xp: 60
+	},
+	{
+		uid: "ab6b23d7",
+		type: "item",
+		item: "industrialforegoing:mob_imprisonment_tool"
+	}]
+}

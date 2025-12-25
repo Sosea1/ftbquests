@@ -1,0 +1,19 @@
+{
+	title: "RF Tools",
+	icon: "rftools:machine_frame",
+	x: 0.0d,
+	y: -2.4583333333333335d,
+	text: [
+		"Много полезного и не очень)"
+	],
+	size: 1.5d,
+	tasks: [{
+		uid: "1e77012c",
+		type: "checkmark"
+	}],
+	rewards: [{
+		uid: "9bf7322f",
+		type: "item",
+		item: "rftools:smartwrench"
+	}]
+}

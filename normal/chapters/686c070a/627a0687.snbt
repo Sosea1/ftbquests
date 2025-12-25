@@ -1,0 +1,29 @@
+{
+	title: "Реакторррр",
+	x: 13.5d,
+	y: -0.5d,
+	text: [
+		"Старый добрый мод на огромные реакторы."
+	],
+	dependencies: [
+		"1fa12bb7"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "7219867e",
+		type: "item",
+		items: [{
+			item: "bigreactors:reactorcasing"
+		}]
+	}],
+	rewards: [{
+		uid: "8f7239c6",
+		type: "xp",
+		xp: 60
+	},
+	{
+		uid: "571dd474",
+		type: "item",
+		item: "bigreactors:reactoraccessport"
+	}]
+}

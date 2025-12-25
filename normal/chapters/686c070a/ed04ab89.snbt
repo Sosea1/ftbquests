@@ -1,0 +1,42 @@
+{
+	title: "Первый быстрый бур",
+	x: 2.0d,
+	y: -2.0d,
+	text: [
+		"Удобно копать большие площади, а возможность зачаровать вообще красота)"
+	],
+	dependencies: [
+		"1fa12bb7"
+	],
+	tasks: [{
+		uid: "789061af",
+		type: "item",
+		items: [{
+			id: "thermalinnovation:drill",
+			Damage: 4s,
+			tag: {
+				Energy: 600000,
+				Mode: 4
+			}
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6ad6c93c",
+		type: "xp",
+		xp: 60
+	},
+	{
+		uid: "3b7d30dd",
+		type: "item",
+		item: {
+			id: "minecraft:enchanted_book",
+			tag: {
+				StoredEnchantments: [{
+					lvl: 5s,
+					id: 32
+				}]
+			}
+		}
+	}]
+}

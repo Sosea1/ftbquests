@@ -1,0 +1,19 @@
+{
+	x: 6.5d,
+	y: -3.0d,
+	text: [
+		"Убирает все зеленое на своем пути."
+	],
+	dependencies: [
+		"811e505c"
+	],
+	tasks: [{
+		uid: "ab7a51cd",
+		type: "item",
+		items: [{
+			item: "avaritia:infinity_axe"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

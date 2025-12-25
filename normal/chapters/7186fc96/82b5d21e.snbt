@@ -1,0 +1,15 @@
+{
+	title: "Милая сумочка",
+	x: -16.0d,
+	y: -11.5d,
+	shape: "hexagon",
+	tasks: [{
+		uid: "b1e96b02",
+		type: "item",
+		items: [{
+			item: "extrautils2:bagofholding"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

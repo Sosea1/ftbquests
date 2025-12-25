@@ -1,0 +1,11 @@
+{
+	x: 2.0d,
+	y: -7.5d,
+	tasks: [{
+		uid: "1a053768",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine2 1 12"
+		}]
+	}]
+}

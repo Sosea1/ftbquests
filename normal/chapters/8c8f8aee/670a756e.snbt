@@ -1,0 +1,31 @@
+{
+	x: 4.5d,
+	y: 4.5d,
+	text: [
+		"Тепличка чтобы росли помидрчики зимой и летом"
+	],
+	dependencies: [
+		"bebab91b"
+	],
+	tasks: [{
+		uid: "a8f94558",
+		type: "item",
+		items: [{
+			item: "actuallyadditions:block_greenhouse_glass"
+		}]
+	}],
+	rewards: [{
+		uid: "9e7fca30",
+		type: "custom",
+		title: "{e2ee.quest.common}",
+		icon: {
+			id: "ftbquests:lootcrate",
+			tag: {
+				type: "common"
+			}
+		},
+		tags: [
+			"loot"
+		]
+	}]
+}

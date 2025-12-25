@@ -1,0 +1,26 @@
+{
+	title: "Делаем &3Пластиковые пластины",
+	x: 22.0d,
+	y: -9.0d,
+	text: [
+		"Наконец-то!"
+	],
+	dependencies: [
+		"011fc5af",
+		"6e480f02"
+	],
+	tasks: [{
+		uid: "c879fcbd",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:basemachine2 1 13"
+		}]
+	},
+	{
+		uid: "72261f96",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:plastic_plate"
+		}]
+	}]
+}

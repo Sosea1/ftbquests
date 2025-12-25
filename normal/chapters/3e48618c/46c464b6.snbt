@@ -1,0 +1,17 @@
+{
+	x: 9.5d,
+	y: 6.0d,
+	shape: "diamond",
+	tasks: [{
+		uid: "bb6b3e3d",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:rotor_wood",
+			tag: {
+				advDmg: 0
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

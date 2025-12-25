@@ -1,0 +1,19 @@
+{
+	x: 6.5d,
+	y: 2.5d,
+	dependencies: [
+		"e7faa522"
+	],
+	tasks: [{
+		uid: "1a5228a5",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:crafting_elements 1 42"
+		}]
+	}],
+	rewards: [{
+		uid: "bd710717",
+		type: "xp",
+		xp: 10
+	}]
+}

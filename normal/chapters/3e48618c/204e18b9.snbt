@@ -1,0 +1,18 @@
+{
+	x: 21.0d,
+	y: -13.5d,
+	shape: "diamond",
+	text: [
+		"Производит квантовую энергию, нужен для &9Квантового карьера"
+	],
+	dependencies: [
+		"fc297825"
+	],
+	tasks: [{
+		uid: "41ea437a",
+		type: "item",
+		items: [{
+			item: "quantum_generators:qg"
+		}]
+	}]
+}

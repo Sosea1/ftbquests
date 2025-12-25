@@ -1,0 +1,19 @@
+{
+	x: 13.5d,
+	y: 10.0d,
+	dependencies: [
+		"b24bb1eb"
+	],
+	tasks: [{
+		uid: "384c01b3",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:water_photon",
+			tag: {
+				advDmg: 0
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

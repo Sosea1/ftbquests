@@ -1,0 +1,17 @@
+{
+	x: 11.5d,
+	y: -2.0d,
+	text: [
+		"Так-то сразу!"
+	],
+	dependencies: [
+		"6edc1e0c"
+	],
+	tasks: [{
+		uid: "786cae5a",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:autoheater"
+		}]
+	}]
+}

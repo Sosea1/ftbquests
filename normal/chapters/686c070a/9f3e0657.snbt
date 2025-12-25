@@ -1,0 +1,38 @@
+{
+	title: "Омнитул",
+	x: 9.0d,
+	y: 5.0d,
+	text: [
+		"Это что еще такое"
+	],
+	dependencies: [
+		"1fa12bb7"
+	],
+	tasks: [{
+		uid: "9d9d5fa1",
+		type: "item",
+		items: [{
+			id: "matteroverdrive:omni_tool",
+			tag: {
+				energy: {
+					energy: 0,
+					capacity: 32000,
+					maxReceive: 128,
+					maxExtract: 128
+				}
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "8623971b",
+		type: "xp",
+		xp: 60
+	},
+	{
+		uid: "44431976",
+		type: "item",
+		item: "deliciousdelights:hot_fudge_sundae"
+	}]
+}

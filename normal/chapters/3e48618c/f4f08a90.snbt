@@ -1,0 +1,56 @@
+{
+	x: -9.5d,
+	y: -9.5d,
+	tasks: [{
+		uid: "bfb4b7a8",
+		type: "item",
+		items: [{
+			id: "gravisuite:advanceddrill",
+			Damage: 26s,
+			tag: {
+				charge: 0.0d
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "ccfe0571",
+		type: "item",
+		items: [{
+			id: "gravisuite:advancedchainsaw",
+			Damage: 26s,
+			tag: {
+				charge: 0.0d
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "3913119a",
+		type: "item",
+		items: [{
+			id: "gravisuite:gravitool",
+			Damage: 26s,
+			tag: {
+				charge: 0.0d
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "dd33f86f",
+		type: "item",
+		items: [{
+			id: "gravisuite:vajra",
+			Damage: 26s,
+			tag: {
+				charge: 0.0d
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

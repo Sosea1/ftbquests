@@ -1,0 +1,23 @@
+{
+	x: 12.5d,
+	y: 0.5d,
+	text: [
+		"Панели со временем засоряются, используйте Очиститель чтобы очистить панель"
+	],
+	dependencies: [
+		"49234bd8"
+	],
+	tasks: [{
+		uid: "60033ad9",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:purifier",
+			Damage: 26s,
+			tag: {
+				charge: 0.0d
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

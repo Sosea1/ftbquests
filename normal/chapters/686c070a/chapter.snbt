@@ -1,0 +1,8 @@
+{
+	title: "Индустриализация",
+	icon: "immersiveengineering:connector 1 7",
+	disable_toast: 1b,
+	always_invisible: 0b,
+	group: 0,
+	default_quest_shape: ""
+}

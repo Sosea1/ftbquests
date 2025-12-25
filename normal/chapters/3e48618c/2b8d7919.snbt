@@ -1,0 +1,19 @@
+{
+	x: 12.5d,
+	y: 12.0d,
+	dependencies: [
+		"6f209b3e"
+	],
+	tasks: [{
+		uid: "c84c1e20",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:water_adronrotor",
+			tag: {
+				advDmg: 0
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

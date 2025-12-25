@@ -1,0 +1,16 @@
+{
+	x: -1.5d,
+	y: -8.5d,
+	shape: "square",
+	dependencies: [
+		"edd7fc72"
+	],
+	size: 0.9d,
+	tasks: [{
+		uid: "a9b28e28",
+		type: "item",
+		items: [{
+			item: "industrialupgrade:radiationresources 1 5"
+		}]
+	}]
+}

@@ -1,0 +1,83 @@
+{
+	x: 9.0d,
+	y: -0.5d,
+	text: [
+		"Зависимось от электро приборов"
+	],
+	dependencies: [
+		"e7faa522"
+	],
+	tasks: [{
+		uid: "e402c0fb",
+		type: "item",
+		items: [{
+			id: "industrialupgrade:wind_meter",
+			Damage: 26s,
+			tag: {
+				charge: 0.0d
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "48482ec6",
+		type: "item",
+		items: [{
+			id: "ic2:chainsaw",
+			Damage: 26s,
+			tag: {
+				charge: 0.0d
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "0bdc40ee",
+		type: "item",
+		items: [{
+			id: "ic2:electric_hoe",
+			Damage: 26s,
+			tag: {
+				charge: 0.0d
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "5adf2352",
+		type: "item",
+		items: [{
+			id: "ic2:electric_treetap",
+			Damage: 26s,
+			tag: {
+				charge: 0.0d
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "70a5df26",
+		type: "item",
+		items: [{
+			id: "ic2:electric_wrench",
+			Damage: 26s,
+			tag: {
+				charge: 0.0d
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "66a7ef30",
+		type: "random",
+		title: "Испытай удачу!",
+		icon: "rftools:luck_module",
+		auto: "disabled",
+		table: 1
+	}]
+}
